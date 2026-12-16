@@ -5,7 +5,7 @@
     <Author>miaw0110</Author>
     <Name>Party Buff Display</Name>
     <Punchline>Mitigation and attack buff percentages next to the party list.</Punchline>
-    <Description>Shows per-member mitigation %, damage-up %, crit/DH rate points and invulnerability, computed locally from visible statuses. No network access, no automation.</Description>
+    <Description>Shows per-member mitigation % and damage-up % as chips next to the party list. The attack chip frame blinks while crit/DH buffs are active.</Description>
     <Tags>party;buff;mitigation</Tags>
   </PropertyGroup>
   <ItemGroup>

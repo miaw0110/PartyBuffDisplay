@@ -3,7 +3,7 @@
     "Author": "miaw0110",
     "Name": "Party Buff Display",
     "Punchline": "Mitigation and attack buff percentages next to the party list.",
-    "Description": "Shows per-member mitigation %, damage-up %, crit/DH rate points and invulnerability, computed locally from visible statuses. No network access, no automation. Open settings with /pbd.",
+    "Description": "Shows per-member mitigation % and damage-up % as chips next to the party list. The attack chip frame blinks while crit/DH buffs are active. Open settings with /pbd.",
     "InternalName": "PartyBuffDisplay",
     "AssemblyVersion": "1.0.0.0",
     "ApplicableVersion": "any",
