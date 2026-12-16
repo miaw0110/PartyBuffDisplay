@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- Match the plugin target framework; adjust with Dalamud API level. -->
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Core\Calculator.cs" Link="Calculator.cs" />
+    <Compile Include="..\Core\Chips.cs" Link="Chips.cs" />
+    <Compile Include="..\Core\Texts.cs" Link="Texts.cs" />
+    <Compile Include="..\Core\Offsets.cs" Link="Offsets.cs" />
+    <Compile Include="..\Core\Presets.cs" Link="Presets.cs" />
+    <Compile Include="..\Core\Reports.cs" Link="Reports.cs" />
+  </ItemGroup>
+</Project>

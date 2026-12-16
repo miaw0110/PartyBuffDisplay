@@ -1,0 +1,18 @@
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>1.0.0.0</Version>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Author>miaw0110</Author>
+    <Name>Party Buff Display</Name>
+    <Punchline>Mitigation and attack buff percentages next to the party list.</Punchline>
+    <Description>Shows per-member mitigation %, damage-up %, crit/DH rate points and invulnerability, computed locally from visible statuses. No network access, no automation.</Description>
+    <Tags>party;buff;mitigation</Tags>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Data\status-table.json" />
+    <Compile Remove="Tests\**" />
+    <None Remove="Tests\**" />
+    <Compile Remove="tools\**" />
+    <None Remove="tools\**" />
+  </ItemGroup>
+</Project>

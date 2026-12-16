@@ -1,0 +1,3998 @@
+{
+  "tableVersion": "0.8.0",
+  "verifiedPatch": "7.5",
+  "entries": [
+    {
+      "statusId": 1193,
+      "name": "リプライザル",
+      "job": "タンク",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": true,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "敵の与ダメージ10%低下",
+      "note": "敵の与ダメージ-10%。実機確認: 木人のdebuffsにraw [1193]、敵数4判定で味方軽減に含まれない分岐も正しく動作",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/"
+    },
+    {
+      "statusId": 1195,
+      "name": "牽制",
+      "job": "近接DPS",
+      "category": "Mitigation",
+      "scope": "Physical",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": true,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "敵の与物理ダメージ10%低下",
+      "note": "敵の与物理-10%",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/dragoon/"
+    },
+    {
+      "statusId": 1195,
+      "name": "牽制",
+      "job": "近接DPS",
+      "category": "Mitigation",
+      "scope": "Magical",
+      "percent": 5,
+      "isSynergy": true,
+      "isEnemyDebuff": true,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "敵の与魔法ダメージ5%低下",
+      "note": "敵の与魔法-5%",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/dragoon/"
+    },
+    {
+      "statusId": 1203,
+      "name": "アドル",
+      "job": "キャスター",
+      "category": "Mitigation",
+      "scope": "Physical",
+      "percent": 5,
+      "isSynergy": true,
+      "isEnemyDebuff": true,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "敵の与物理ダメージ5%低下",
+      "note": "敵の与物理-5%",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/redmage/"
+    },
+    {
+      "statusId": 1203,
+      "name": "アドル",
+      "job": "キャスター",
+      "category": "Mitigation",
+      "scope": "Magical",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": true,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "敵の与魔法ダメージ10%低下",
+      "note": "敵の与魔法-10%",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/redmage/"
+    },
+    {
+      "statusId": 860,
+      "name": "ウェポンブレイク",
+      "job": "機工士",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": true,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "敵の与ダメージ10%低下",
+      "note": "敵の与ダメージ-10%",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/machinist/"
+    },
+    {
+      "statusId": 1934,
+      "name": "トルバドゥール",
+      "job": "吟遊詩人",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 15,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ15%軽減",
+      "note": "タクティシャン/守りのサンバと同時付与不可。Lv98特性で15%",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/bard"
+    },
+    {
+      "statusId": 1951,
+      "name": "タクティシャン",
+      "job": "機工士",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 15,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ15%軽減",
+      "note": "トルバドゥール/守りのサンバと同時付与不可",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/machinist/"
+    },
+    {
+      "statusId": 1826,
+      "name": "守りのサンバ",
+      "job": "踊り子",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 15,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ15%軽減",
+      "note": "トルバドゥール/タクティシャンと同時付与不可",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/dancer/"
+    },
+    {
+      "statusId": 1839,
+      "name": "ハート・オブ・ライト",
+      "job": "ガンブレイカー",
+      "category": "Mitigation",
+      "scope": "Physical",
+      "percent": 5,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被物理ダメージ5%軽減",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/"
+    },
+    {
+      "statusId": 1839,
+      "name": "ハート・オブ・ライト",
+      "job": "ガンブレイカー",
+      "category": "Mitigation",
+      "scope": "Magical",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被魔法ダメージ10%軽減",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/"
+    },
+    {
+      "statusId": 1894,
+      "name": "ダークミッショナリー",
+      "job": "暗黒騎士",
+      "category": "Mitigation",
+      "scope": "Physical",
+      "percent": 5,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被物理ダメージ5%軽減",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/"
+    },
+    {
+      "statusId": 1894,
+      "name": "ダークミッショナリー",
+      "job": "暗黒騎士",
+      "category": "Mitigation",
+      "scope": "Magical",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被魔法ダメージ10%軽減",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/"
+    },
+    {
+      "statusId": 317,
+      "name": "フェイイルミネーション",
+      "job": "学者",
+      "category": "Mitigation",
+      "scope": "Magical",
+      "percent": 5,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "medium",
+      "effect": "被魔法ダメージ5%軽減",
+      "note": "セラフィム時は1875に変化。説明文が旧仕様寄り",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/"
+    },
+    {
+      "statusId": 2707,
+      "name": "バマジク",
+      "job": "赤魔道士",
+      "category": "Mitigation",
+      "scope": "Magical",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被魔法ダメージ10%軽減",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/redmage/"
+    },
+    {
+      "statusId": 2711,
+      "name": "怒濤の計",
+      "job": "学者",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/"
+    },
+    {
+      "statusId": 1873,
+      "name": "テンパランス：効果",
+      "job": "白魔道士",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減",
+      "note": "被ダメージ10%軽減。実機確定: 白・戦士両者に付与され両者とも軽減10.0%/10.0%表示、unknownなし（範囲内で再付与される短時間ステータスとみられる）。白自身の回復量上昇分は1872で無視リスト側",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/"
+    },
+    {
+      "statusId": 2708,
+      "name": "アクアヴェール",
+      "job": "白魔道士",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 15,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ15%軽減",
+      "note": "単体対象の被ダメージ15%軽減・8秒。実機確定: 戦士に2708 rem=8.0、軽減15.0%/15.0%表示",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/"
+    },
+    {
+      "statusId": 1191,
+      "name": "ランパート",
+      "job": "タンク",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 20,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ20%軽減",
+      "note": "実機確認: 残り20.0秒・軽減20%表示で1191に確定。同名候補4168は正体未確認のため削除",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/"
+    },
+    {
+      "statusId": 74,
+      "name": "センチネル",
+      "job": "ナイト",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 30,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ30%軽減",
+      "note": "Lv92でエクストリームガードに置換",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/"
+    },
+    {
+      "statusId": 3829,
+      "name": "エクストリームガード",
+      "job": "ナイト",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 40,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ40%軽減",
+      "note": "Lv92〜。バリア付随は表示対象外",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/"
+    },
+    {
+      "statusId": 89,
+      "name": "ヴェンジェンス",
+      "job": "戦士",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 30,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ30%軽減",
+      "note": "Lv92でダムネーションに置換",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/"
+    },
+    {
+      "statusId": 3832,
+      "name": "ダムネーション",
+      "job": "戦士",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 40,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ40%軽減",
+      "note": "Lv92〜。実機確認: 残り15.0秒・param=100・軽減40%表示",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/"
+    },
+    {
+      "statusId": 747,
+      "name": "シャドウウォール",
+      "job": "暗黒騎士",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 30,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ30%軽減",
+      "note": "Lv92でシャドウヴィジルに置換",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/"
+    },
+    {
+      "statusId": 3835,
+      "name": "シャドウヴィジル",
+      "job": "暗黒騎士",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 40,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ40%軽減",
+      "note": "Lv92〜",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/"
+    },
+    {
+      "statusId": 1834,
+      "name": "ネビュラ",
+      "job": "ガンブレイカー",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 30,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ30%軽減",
+      "note": "Lv92でグレートネビュラに置換",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/"
+    },
+    {
+      "statusId": 3838,
+      "name": "グレートネビュラ",
+      "job": "ガンブレイカー",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 40,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ40%軽減",
+      "note": "Lv92〜",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/"
+    },
+    {
+      "statusId": 746,
+      "name": "ダークマインド",
+      "job": "暗黒騎士",
+      "category": "Mitigation",
+      "scope": "Physical",
+      "percent": 10,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被物理ダメージ10%軽減",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/"
+    },
+    {
+      "statusId": 746,
+      "name": "ダークマインド",
+      "job": "暗黒騎士",
+      "category": "Mitigation",
+      "scope": "Magical",
+      "percent": 20,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被魔法ダメージ20%軽減",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/"
+    },
+    {
+      "statusId": 1174,
+      "name": "インターベンション",
+      "job": "ナイト",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": true,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減（条件付き）",
+      "note": "条件付き: 自身にランパート/エクストリームガード中は合計20%。表示値は10%+印",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/"
+    },
+    {
+      "statusId": 2675,
+      "name": "ナイトの堅守",
+      "job": "ナイト",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": true,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減（条件付き）",
+      "note": "条件付き: インターベンション由来10%/ホーリーシェルトロン由来15%。表示値は10%+印",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/"
+    },
+    {
+      "statusId": 2674,
+      "name": "ホーリーシェルトロン",
+      "job": "ナイト",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 15,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ15%軽減",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/"
+    },
+    {
+      "statusId": 409,
+      "name": "ホルムギャング",
+      "job": "戦士",
+      "category": "Invuln",
+      "scope": "All",
+      "percent": 0,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "無敵",
+      "note": "HPが1より減らない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/"
+    },
+    {
+      "statusId": 2677,
+      "name": "戦嵐",
+      "job": "戦士",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与ダメージ10%上昇",
+      "note": "自身の与ダメージ10%上昇。シュトルムブレハ／ミスリルテンペストのコンボボーナスで30秒付与・既付与時は30秒延長、バーサク／原初の解放で10秒延長（最大60秒、ウォークライ自体に延長なし）。公式表記は物理/魔法の限定なしのためscope=All。実機確認: シュトルムブレハ後に戦士へ2677 rem=30.0が付与（当時未登録で攻撃バフ+0.0%表示だった）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/"
+    },
+    {
+      "statusId": 82,
+      "name": "インビンシブル",
+      "job": "ナイト",
+      "category": "Invuln",
+      "scope": "All",
+      "percent": 0,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "無敵",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/"
+    },
+    {
+      "statusId": 810,
+      "name": "リビングデッド",
+      "job": "暗黒騎士",
+      "category": "InvulnPre",
+      "scope": "All",
+      "percent": 0,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "無敵前段階",
+      "note": "無敵前段階",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/"
+    },
+    {
+      "statusId": 811,
+      "name": "ウォーキングデッド",
+      "job": "暗黒騎士",
+      "category": "Invuln",
+      "scope": "All",
+      "percent": 0,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "無敵",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/"
+    },
+    {
+      "statusId": 3255,
+      "name": "デッドリバース",
+      "job": "暗黒騎士",
+      "category": "Invuln",
+      "scope": "All",
+      "percent": 0,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "無敵",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/"
+    },
+    {
+      "statusId": 1836,
+      "name": "ボーライド",
+      "job": "ガンブレイカー",
+      "category": "Invuln",
+      "scope": "All",
+      "percent": 0,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "無敵",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/"
+    },
+    {
+      "statusId": 786,
+      "name": "バトルリタニー",
+      "job": "竜騎士",
+      "category": "CritRate",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "クリティカル発動率+10",
+      "note": "クリティカル発動率+10ポイント",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/dragoon/"
+    },
+    {
+      "statusId": 141,
+      "name": "バトルボイス",
+      "job": "吟遊詩人",
+      "category": "DirectHitRate",
+      "scope": "All",
+      "percent": 20,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "ダイレクトヒット発動率+20",
+      "note": "DH発動率+20ポイント",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/bard"
+    },
+    {
+      "statusId": 2964,
+      "name": "光神のフィナーレ",
+      "job": "吟遊詩人",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 6,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": true,
+      "idConfidence": "high",
+      "effect": "与ダメージ6%上昇（条件付き）",
+      "note": "条件付き: コーダ1種2%/2種4%/3種6%。表示値は最大6%+印",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/bard"
+    },
+    {
+      "statusId": 2217,
+      "name": "賢人のバラード",
+      "job": "吟遊詩人",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 1,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与ダメージ1%上昇",
+      "note": "歌シナジー",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/bard"
+    },
+    {
+      "statusId": 2218,
+      "name": "軍神のパイオン",
+      "job": "吟遊詩人",
+      "category": "DirectHitRate",
+      "scope": "All",
+      "percent": 3,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "ダイレクトヒット発動率+3",
+      "note": "歌シナジー",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/bard"
+    },
+    {
+      "statusId": 2216,
+      "name": "旅神のメヌエット",
+      "job": "吟遊詩人",
+      "category": "CritRate",
+      "scope": "All",
+      "percent": 2,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "クリティカル発動率+2",
+      "note": "歌シナジー",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/bard"
+    },
+    {
+      "statusId": 1221,
+      "name": "連環計",
+      "job": "学者",
+      "category": "CritRate",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": true,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "対象がクリティカルを受ける確率+10",
+      "note": "敵デバフ型: 対象がクリティカルを受ける確率+10ポイント",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/"
+    },
+    {
+      "statusId": 3849,
+      "name": "毒盛の術",
+      "job": "忍者",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 5,
+      "isSynergy": true,
+      "isEnemyDebuff": true,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "対象の受けるダメージ5%上昇",
+      "note": "敵デバフ型: 対象の受けるダメージ+5%",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/ninja/"
+    },
+    {
+      "statusId": 3254,
+      "name": "だまし討ち",
+      "job": "忍者",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": false,
+      "isEnemyDebuff": true,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "対象への与ダメージ10%上昇（自身限定）",
+      "note": "敵付与・自身限定。現行はパーティシナジーではない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/ninja/"
+    },
+    {
+      "statusId": 3906,
+      "name": "百雷銃",
+      "job": "忍者",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": false,
+      "isEnemyDebuff": true,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "対象への与ダメージ10%上昇（自身限定）",
+      "note": "敵付与・自身限定。Lv92〜",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/ninja/"
+    },
+    {
+      "statusId": 1239,
+      "name": "エンボルデン(自身分)",
+      "job": "赤魔道士",
+      "category": "DamageUp",
+      "scope": "Magical",
+      "percent": 10,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与魔法ダメージ10%上昇",
+      "note": "自身の与魔法+10%",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/redmage/"
+    },
+    {
+      "statusId": 1297,
+      "name": "エンボルデン(パーティ分)",
+      "job": "赤魔道士",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 5,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与ダメージ5%上昇",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/redmage/"
+    },
+    {
+      "statusId": 1822,
+      "name": "テクニカルフィニッシュ",
+      "job": "踊り子",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 5,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": true,
+      "idConfidence": "high",
+      "effect": "与ダメージ5%上昇（条件付き）",
+      "note": "条件付き: ステップ成功回数で1/2/3/5%。表示値は最大5%+印",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/dancer/"
+    },
+    {
+      "statusId": 1825,
+      "name": "攻めのタンゴ",
+      "job": "踊り子",
+      "category": "CritRate",
+      "scope": "All",
+      "percent": 20,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "クリティカル発動率+20",
+      "note": "自身+パートナー",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/dancer/"
+    },
+    {
+      "statusId": 1825,
+      "name": "攻めのタンゴ",
+      "job": "踊り子",
+      "category": "DirectHitRate",
+      "scope": "All",
+      "percent": 20,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "ダイレクトヒット発動率+20",
+      "note": "自身+パートナー",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/dancer/"
+    },
+    {
+      "statusId": 1185,
+      "name": "桃園結義：攻撃",
+      "job": "モンク",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 5,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与ダメージ5%上昇",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/monk/"
+    },
+    {
+      "statusId": 2599,
+      "name": "アルケインサークル",
+      "job": "リーパー",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 3,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与ダメージ3%上昇",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/reaper/"
+    },
+    {
+      "statusId": 2703,
+      "name": "シアリングライト",
+      "job": "召喚士",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 5,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与ダメージ5%上昇",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/summoner"
+    },
+    {
+      "statusId": 1878,
+      "name": "ディヴィネーション",
+      "job": "占星術師",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 6,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与ダメージ6%上昇",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/"
+    },
+    {
+      "statusId": 76,
+      "name": "ファイト・オア・フライト",
+      "job": "ナイト",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 25,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与ダメージ25%上昇",
+      "note": "現行は物理限定ではない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/"
+    },
+    {
+      "statusId": 1864,
+      "name": "ランスチャージ",
+      "job": "竜騎士",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与ダメージ10%上昇",
+      "note": "現行は自身のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/dragoon/"
+    },
+    {
+      "statusId": 2720,
+      "name": "竜槍",
+      "job": "竜騎士",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与ダメージ10%上昇",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/dragoon/"
+    },
+    {
+      "statusId": 1181,
+      "name": "紅蓮の極意",
+      "job": "モンク",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 15,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与ダメージ15%上昇",
+      "note": "",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/monk/"
+    },
+    {
+      "statusId": 1856,
+      "name": "シェルトロン",
+      "job": "ナイト",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 15,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ15%軽減",
+      "note": "Lv35〜81（Lv82でホーリーシェルトロン2674に置換）。被ダメージ15%軽減・6秒。同名728は説明文が旧仕様（次の1回を確実にブロック）・全クラス分類のため除外し、説明文が軽減・ナイト分類の1856を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/"
+    },
+    {
+      "statusId": 1176,
+      "name": "パッセージ・オブ・アームズ：効果",
+      "job": "ナイト",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 15,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ15%軽減",
+      "note": "後方扇範囲内のパーティメンバーの被ダメージ15%軽減。範囲内でのみ付与される側のステータス（IsPermanent=true、テンパランス：効果1873と同型）。ナイト自身のブロック発動率100%分はカテゴリ外で計上しない。発生側ステータス1175は無視候補",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/"
+    },
+    {
+      "statusId": 86,
+      "name": "バーサク",
+      "job": "戦士",
+      "category": "CritRate",
+      "scope": "All",
+      "percent": 0,
+      "guaranteed": true,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "クリティカル確定",
+      "note": "条件付き: ウェポンスキルが必ずクリティカルかつダイレクトヒット（3スタック・15秒、Lv70で原初の解放に置換）。確定クリ/DHの100%扱いは仕様上表示値は100+印とし、合算方法は仕様上の判断。説明文・MaxStacks=3が公式ガイドと一致し同名3257（永続・与ダメ上昇）と判別。確定クリ/DHは発動率加算から分離し別チップ表示（guaranteed: true、percentは不使用、条件付き印なし）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/"
+    },
+    {
+      "statusId": 86,
+      "name": "バーサク",
+      "job": "戦士",
+      "category": "DirectHitRate",
+      "scope": "All",
+      "percent": 0,
+      "guaranteed": true,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "ダイレクトヒット確定",
+      "note": "条件付き: ウェポンスキルが必ずクリティカルかつダイレクトヒット（3スタック・15秒）。確定クリ/DHの100%扱いは仕様上表示値は100+印。確定クリ/DHは発動率加算から分離し別チップ表示（guaranteed: true、percentは不使用、条件付き印なし）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/"
+    },
+    {
+      "statusId": 1177,
+      "name": "原初の解放",
+      "job": "戦士",
+      "category": "CritRate",
+      "scope": "All",
+      "percent": 0,
+      "guaranteed": true,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "クリティカル確定",
+      "note": "条件付き: フェルクリーヴ/デシメートが必ずクリティカルかつダイレクトヒット（3スタック・15秒）。対象アクション限定のため常時100%ではない。表示値は100+印とし合算方法は仕様上の判断。説明文・MaxStacks=3が公式ガイドと一致し同名1303（移動速度・PvP系）と判別。確定クリ/DHは発動率加算から分離し別チップ表示（guaranteed: true、percentは不使用、条件付き印なし）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/"
+    },
+    {
+      "statusId": 1177,
+      "name": "原初の解放",
+      "job": "戦士",
+      "category": "DirectHitRate",
+      "scope": "All",
+      "percent": 0,
+      "guaranteed": true,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "ダイレクトヒット確定",
+      "note": "条件付き: フェルクリーヴ/デシメート限定で必ずダイレクトヒット。表示値は100+印。確定クリ/DHは発動率加算から分離し別チップ表示（guaranteed: true、percentは不使用、条件付き印なし）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/"
+    },
+    {
+      "statusId": 735,
+      "name": "原初の直感",
+      "job": "戦士",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減",
+      "note": "Lv56〜81（Lv82で原初の血気に置換）。被ダメージ10%軽減・6秒。原初の猛り/血気とリキャスト共有。候補は735のみで説明文（命中時回復＋軽減）が公式ガイドと一致",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/"
+    },
+    {
+      "statusId": 2678,
+      "name": "原初の血気",
+      "job": "戦士",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減",
+      "note": "被ダメージ10%軽減・8秒。追加で原初の血潮2679（10%・4秒）とバリア原初の血煙が付くため、最初の4秒は血気＋血潮の二重計上が正しい。原初の猛りとリキャスト共有（同時使用不可）。同名3030は説明文がHP吸収のみのため除外",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/"
+    },
+    {
+      "statusId": 1858,
+      "name": "原初の猛り［被］",
+      "job": "戦士",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減",
+      "note": "対象側ステータス。被ダメージ10%軽減・8秒。追加で原初の血潮2679（10%・4秒）とバリア原初の血煙が付く。戦士自身側1857は回復のみで軽減なし（無視候補）。同名2062は説明文がHP吸収の旧/PvP系のため除外",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/"
+    },
+    {
+      "statusId": 2679,
+      "name": "原初の血潮",
+      "job": "戦士",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減",
+      "note": "原初の血気（自身）/原初の猛り（対象）の追加効果。被ダメージ10%軽減・4秒。本体ステータス（2678/1858）と重なる二重計上が正しい",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/"
+    },
+    {
+      "statusId": 751,
+      "name": "暗黒",
+      "job": "暗黒騎士",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "medium",
+      "effect": "与ダメージ10%上昇",
+      "note": "自身の与ダメージ10%上昇。シュトルムブレハ／ミスリルテンペストのコンボボーナスで30秒付与・既付与時は30秒延長、バーサク／原初の解放で10秒延長（最大60秒、ウォークライ自体に延長なし）。候補は751のみ（英語名Darkside、ParamModifier=10）だが説明文が旧仕様（MP自然回復停止）でIsPermanent=trueのため実機確認要。ブラッドウェポン/ブラッドデリリアムはMP・ゲージ回復のみで与ダメ上昇なし",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/"
+    },
+    {
+      "statusId": 2682,
+      "name": "オブレーション",
+      "job": "暗黒騎士",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減",
+      "note": "自身またはパーティメンバー1人の被ダメージ10%軽減・10秒（2チャージ）。候補は2682のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/"
+    },
+    {
+      "statusId": 1831,
+      "name": "ノー・マーシー",
+      "job": "ガンブレイカー",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 20,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与ダメージ20%上昇",
+      "note": "自身の与ダメージ20%上昇・20秒。同名3042は説明文に移動速度・回復上昇を含むPvP系のため除外",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/"
+    },
+    {
+      "statusId": 1832,
+      "name": "カモフラージュ",
+      "job": "ガンブレイカー",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減",
+      "note": "被ダメージ10%軽減・20秒。受け流し発動率+50%分はカテゴリ外で計上しない。候補は1832のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/"
+    },
+    {
+      "statusId": 1840,
+      "name": "ハート・オブ・ストーン",
+      "job": "ガンブレイカー",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 15,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ15%軽減",
+      "note": "Lv68〜81（Lv82でハート・オブ・コランダムに置換）。対象の被ダメージ15%軽減・7秒。候補は1840のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/"
+    },
+    {
+      "statusId": 2683,
+      "name": "ハート・オブ・コランダム",
+      "job": "ガンブレイカー",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 15,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "medium",
+      "effect": "被ダメージ15%軽減",
+      "note": "候補ID。4295と説明文・アイコン・分類が同一で判別不能、実機確認要。対象の被ダメージ15%軽減・8秒。追加でクラリティー・オブ・コランダム2684（15%・4秒）が付くため最初の4秒は二重計上が正しい",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/"
+    },
+    {
+      "statusId": 4295,
+      "name": "ハート・オブ・コランダム",
+      "job": "ガンブレイカー",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 15,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "medium",
+      "effect": "被ダメージ15%軽減",
+      "note": "候補ID。2683と説明文・アイコン・分類が同一で判別不能、実機確認要。対象の被ダメージ15%軽減・8秒",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/"
+    },
+    {
+      "statusId": 2684,
+      "name": "クラリティー・オブ・コランダム",
+      "job": "ガンブレイカー",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 15,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ15%軽減",
+      "note": "ハート・オブ・コランダムの追加効果。被ダメージ15%軽減・4秒。本体ステータスと重なる二重計上が正しい。候補は2684のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/"
+    },
+    {
+      "statusId": 1219,
+      "name": "インドゥルゲンティア",
+      "job": "白魔道士",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減",
+      "note": "自身と周囲のパーティメンバーの被ダメージ10%軽減・10秒。候補は1219のみで説明文（軽減＋追加回復）が公式ガイドと一致",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/"
+    },
+    {
+      "statusId": 1875,
+      "name": "セラフィックイルミネーション",
+      "job": "学者",
+      "category": "Mitigation",
+      "scope": "Magical",
+      "percent": 5,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被魔法ダメージ5%軽減",
+      "note": "セラフィム時のイルミネーション。被魔法ダメージ5%軽減・20秒。フェイイルミネーション317とExclusionGroup=68で同時付与不可（公式ガイド明記）。回復量上昇分はカテゴリ外。同名4402は回復量のみ・永続のPvP系のため除外",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/"
+    },
+    {
+      "statusId": 299,
+      "name": "野戦治療の陣：効果",
+      "job": "学者",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "medium",
+      "effect": "被ダメージ10%軽減",
+      "note": "既存1944/2637は説明文が「エリアを発生させている状態」で学者側の地面設置ステータスとみられ、味方に付く軽減は「野戦治療の陣：効果」側（IsPermanent=true、範囲内で再付与される型）。299と2638は全フィールド同一で判別不能のため両方候補登録し実機確認要。被ダメージ10%軽減、地面設置・範囲内のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/"
+    },
+    {
+      "statusId": 2638,
+      "name": "野戦治療の陣：効果",
+      "job": "学者",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "medium",
+      "effect": "被ダメージ10%軽減",
+      "note": "既存1944/2637（地面設置側）ではなく味方付与側の候補。299と判別不能、実機確認要。被ダメージ10%軽減、地面設置・範囲内のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/"
+    },
+    {
+      "statusId": 849,
+      "name": "運命の輪：効果",
+      "job": "占星術師",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "medium",
+      "effect": "被ダメージ10%軽減",
+      "note": "候補ID。1206と説明文・アイコン・ExclusionGroup=65が同一で判別不能、実機確認要。実行時に自身と周囲30mのパーティメンバーへ被ダメージ10%軽減・10秒。継続回復分は別ステータスでカテゴリ外",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/"
+    },
+    {
+      "statusId": 1206,
+      "name": "運命の輪：効果",
+      "job": "占星術師",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "medium",
+      "effect": "被ダメージ10%軽減",
+      "note": "候補ID。849と判別不能、実機確認要。被ダメージ10%軽減・10秒",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/"
+    },
+    {
+      "statusId": 2717,
+      "name": "エクザルテーション",
+      "job": "占星術師",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減",
+      "note": "自身またはパーティメンバー1人の被ダメージ10%軽減・8秒。候補は2717のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/"
+    },
+    {
+      "statusId": 3896,
+      "name": "サンサイン",
+      "job": "占星術師",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減",
+      "note": "自身と周囲のパーティメンバーの被ダメージ10%軽減・15秒（ニュートラルセクト後の追加アクション）。候補は3896のみ（3895は実行可フラグ）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/"
+    },
+    {
+      "statusId": 3887,
+      "name": "アーゼマの均衡",
+      "job": "占星術師",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 6,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": true,
+      "idConfidence": "high",
+      "effect": "与ダメージ6%上昇（条件付き）",
+      "note": "条件付き: 対象が近接主体ジョブなら与ダメージ6%、それ以外3%・15秒。表示値は最大6%+印（対象ジョブ判定で正確化可能）。現行カード群3887〜3892の1つで、旧829/1338/1882（ExclusionGroup=25の旧カード系）と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/"
+    },
+    {
+      "statusId": 3889,
+      "name": "ハルオーネの槍",
+      "job": "占星術師",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 6,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": true,
+      "idConfidence": "high",
+      "effect": "与ダメージ6%上昇（条件付き）",
+      "note": "条件付き: 対象が遠隔主体ジョブなら与ダメージ6%、それ以外3%・15秒。表示値は最大6%+印（対象ジョブ判定で正確化可能）。現行カード群3887〜3892の1つで、旧832（クリ率上昇）/1885と判別。現行はクリ率カードではない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/"
+    },
+    {
+      "statusId": 3890,
+      "name": "世界樹の幹",
+      "job": "占星術師",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減",
+      "note": "対象の被ダメージ10%軽減・15秒。現行カード群3887〜3892の1つで、旧830/1339/1883（ExclusionGroup=25の旧カード系）と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/"
+    },
+    {
+      "statusId": 2618,
+      "name": "ケーラコレ",
+      "job": "賢者",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減",
+      "note": "自身と周囲のパーティメンバーの被ダメージ10%軽減・15秒。タウロコレ2619とExclusionGroup=122で同時付与不可（公式ガイド明記）。継続回復分はケーラコレ［回］2938でカテゴリ外（無視候補）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/"
+    },
+    {
+      "statusId": 2619,
+      "name": "タウロコレ",
+      "job": "賢者",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減",
+      "note": "対象1人の被ダメージ10%軽減・15秒。ケーラコレ2618と同時付与不可",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/"
+    },
+    {
+      "statusId": 3003,
+      "name": "ホーリズム",
+      "job": "賢者",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減",
+      "note": "自身と周囲のパーティメンバーの被ダメージ10%軽減・20秒。バリア分はホーリズム［バリア］3365でカテゴリ外（無視候補）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/"
+    },
+    {
+      "statusId": 1179,
+      "name": "金剛の極意",
+      "job": "モンク",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 20,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ20%軽減",
+      "note": "自身の被ダメージ20%軽減・10秒。XIVAPI Statusシートでモンクカテゴリ・説明「受けるダメージの一部が軽減される状態」・ParamModifier=-20が現行効果量と一致。同名1310（説明が旧トリガー仕様「一定量のダメージを受けると金剛の決意が発動」）と2008（ParamModifier=-10、PvP/旧仕様とみられる）は除外。被弾時に付く金剛の決意（継続回復）は無視リスト側1180",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/monk/"
+    },
+    {
+      "statusId": 116,
+      "name": "ライフサージ",
+      "job": "竜騎士",
+      "category": "CritRate",
+      "scope": "All",
+      "percent": 0,
+      "guaranteed": true,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "クリティカル確定",
+      "note": "条件付き確定クリティカル: 効果時間5秒中に実行する次の1回のウェポンスキルのみ必ずクリティカルヒット（HP吸収付き、最大2チャージ）。表示値は100%+印とし、通常の発動率加算として合算すると全攻撃が確定クリであるかのような過大表示になるため、合算対象から外すか印付き表示にするかは仕様上の判断。XIVAPI Statusシート116の説明文が公式ガイドとほぼ一致。同名2175（説明「次に実行するウェポンスキルのダメージが上昇」）と3259（説明「一部のウェポンスキルが必ずクリティカル」）は現行PvE説明と一致しないため除外。確定クリ/DHは発動率加算から分離し別チップ表示（guaranteed: true、percentは不使用、条件付き印なし）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/dragoon/"
+    },
+    {
+      "statusId": 3177,
+      "name": "紅の竜血",
+      "job": "竜騎士",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 15,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "medium",
+      "effect": "与ダメージ15%上昇",
+      "note": "自身の与ダメージ15%上昇・20秒。XIVAPI Statusシートに紅の竜血は3177の1行のみ（竜騎士カテゴリ）だが、説明文「与ダメージが上昇する代わりに被ダメージも上昇している状態」はPvP版ゲイルスコグル（与ダメージ25%上昇・被ダメージ15%上昇）の説明と一致し、PvEの15%上昇のみとは一致しない。PvE/PvP共用行なのか、PvEではゲージ状態のみでステータス付与がないのか判別できていないため、実機確認（ゲイルスコグル実行時に3177が付くか）まではmedium。実機で付かない場合はnull行のままにするか行自体の削除を検討",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/dragoon/"
+    },
+    {
+      "statusId": 3183,
+      "name": "ぶんどる",
+      "job": "忍者",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 5,
+      "isSynergy": true,
+      "isEnemyDebuff": true,
+      "conditional": false,
+      "idConfidence": "medium",
+      "effect": "対象の受けるダメージ5%上昇",
+      "note": "敵デバフ型: 対象の受けるダメージ+5%・20秒。Lv66特性「ぶんどる皆伝」で毒盛の術3849に変化するため低レベル帯のみ。公式ガイド表記は付与効果名「被ダメージ上昇」だが、Statusシートの行名は「ぶんどる」3183（忍者カテゴリ、説明「受けるダメージが増加する状態」）で同名行は他にない。ただしアイコン214942と近傍行がPvP系の並びのため、実機確認まではmedium",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/ninja/"
+    },
+    {
+      "statusId": 1298,
+      "name": "風月",
+      "job": "侍",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 13,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与ダメージ13%上昇",
+      "note": "自身の与ダメージ13%上昇・40秒。陣風/満月のコンボボーナス、明鏡止水中月光命中で付与。XIVAPI Statusシート1298（全クラス、説明「与ダメージが上昇した状態」、ParamModifier=15は旧効果量とみられる）。同名1449（侍カテゴリ、説明「一定量のダメージを軽減する状態」、ParamModifier=100）はPvP行とみられ除外。対になる風花（速度短縮）は無視リスト側1299",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/samurai/"
+    },
+    {
+      "statusId": 1232,
+      "name": "心眼",
+      "job": "侍",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": true,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減（条件付き）",
+      "note": "条件付き: 効果時間4秒中に受ける1回の攻撃のみダメージ10%軽減（成功で剣気+10）。表示値は10%+印。Lv82特性「心眼皆伝」で天眼通3853に変化するため低レベル帯のみ。XIVAPI Statusシート1232（全クラス、説明「次の1回の受けるダメージについて、その一部が軽減される状態」、ParamModifier=-20は旧効果量とみられる）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/samurai/"
+    },
+    {
+      "statusId": 3853,
+      "name": "天眼通",
+      "job": "侍",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": true,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減（条件付き）",
+      "note": "条件付き: 効果時間4秒中に受ける1回の攻撃のみダメージ10%軽減。表示値は10%+印。成功すると剣気+10し天眼通：生3854に変化。Lv82〜（心眼1232の上位置換）。XIVAPI Statusシート3853（侍カテゴリ、説明「受けるダメージの一部が軽減される状態」、ParamModifier=-10が現行効果量と一致）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/samurai/"
+    },
+    {
+      "statusId": 3854,
+      "name": "天眼通：生",
+      "job": "侍",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "被ダメージ10%軽減",
+      "note": "自身の被ダメージ10%軽減・9秒。天眼通3853成功時のみ発生するが、付与中は常時軽減のためconditional=false。付随する継続回復（回復力200）は表示対象外。XIVAPI Statusシート3854（侍カテゴリ、説明「受けるダメージの一部が軽減され、かつ連続してHPが回復している状態」）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/samurai/"
+    },
+    {
+      "statusId": 2586,
+      "name": "デスデザイン",
+      "job": "リーパー",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": false,
+      "isEnemyDebuff": true,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "対象への与ダメージ10%上昇（自身限定）",
+      "note": "敵付与・自身限定: 付与したリーパーから対象へのダメージ10%上昇・30秒（最大60秒まで延長）。シャドウ・オブ・デス/ワーラル・オブ・デスで付与。だまし討ち3254・百雷銃3906と同じ扱い。XIVAPI Statusシート2586（リーパーカテゴリ、説明「この効果を付与したプレイヤーから受けるダメージが増加する状態…」、ParamModifier=10）で同名行は他にない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/reaper/"
+    },
+    {
+      "statusId": 3668,
+      "name": "猛襲",
+      "job": "ヴァイパー",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 10,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与ダメージ10%上昇",
+      "note": "自身の与ダメージ10%上昇・40秒。弐の牙/弐の大牙/弐の蛇/弐の大蛇で付与。XIVAPI Statusシート3668（ヴァイパーカテゴリ、説明「与ダメージが上昇した状態」、ParamModifier=10）。同名4120（ParamModifier=100）はPvP行とみられ除外。対になる疾速（速度短縮）は無視リスト側3669。タスク文の漏れ候補例「狩人の本能」は現行公式ガイド・Statusシートのいずれにも存在せず、現行の自身バフは猛襲と疾速のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/viper/"
+    },
+    {
+      "statusId": 125,
+      "name": "猛者の撃",
+      "job": "吟遊詩人",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 15,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与ダメージ15%上昇",
+      "note": "自身の与ダメージ15%上昇・20秒。公式表記は物理/魔法の限定なしのためscope=All。XIVAPI v2 Statusシート日本語名完全一致検索で同名行は125のみ（説明「与ダメージが向上した状態。」、アイコン210354）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/bard"
+    },
+    {
+      "statusId": 851,
+      "name": "整備",
+      "job": "機工士",
+      "category": "CritRate",
+      "scope": "All",
+      "percent": 0,
+      "guaranteed": true,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "クリティカル確定",
+      "note": "条件付き: 効果時間5秒中に実行する1回のウェポンスキルが必ずクリティカルヒットかつダイレクトヒットする（継続ダメージ等のステータスには適用なし）。表示値は100+印だが、発動率の加算合算にそのまま入れると100超え・実効とずれるため、確定クリ/DHの表示方法（仕様）が決まるまでは印必須。クリ/DH発動率上昇効果を受けている場合は与ダメージが上昇する仕様だが上昇量は公式ガイド未記載。XIVAPI v2 Statusシート日本語名完全一致検索で同名行は851のみ（説明が公式効果文と一致）。確定クリ/DHは発動率加算から分離し別チップ表示（guaranteed: true、percentは不使用、条件付き印なし）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/machinist/"
+    },
+    {
+      "statusId": 851,
+      "name": "整備",
+      "job": "機工士",
+      "category": "DirectHitRate",
+      "scope": "All",
+      "percent": 0,
+      "guaranteed": true,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "ダイレクトヒット確定",
+      "note": "条件付き: 効果時間5秒中に実行する1回のウェポンスキルが必ずクリティカルヒットかつダイレクトヒットする（継続ダメージ等のステータスには適用なし）。表示値は100+印だが、発動率の加算合算にそのまま入れると100超え・実効とずれるため、確定クリ/DHの表示方法（仕様）が決まるまでは印必須。クリ/DH発動率上昇効果を受けている場合は与ダメージが上昇する仕様だが上昇量は公式ガイド未記載。XIVAPI v2 Statusシート日本語名完全一致検索で同名行は851のみ（説明が公式効果文と一致）。確定クリ/DHは発動率加算から分離し別チップ表示（guaranteed: true、percentは不使用、条件付き印なし）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/machinist/"
+    },
+    {
+      "statusId": 2177,
+      "name": "タクティシャン",
+      "job": "機工士",
+      "category": "Mitigation",
+      "scope": "All",
+      "percent": 15,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "medium",
+      "effect": "被ダメージ15%軽減",
+      "note": "既存1951と同名・同説明「受けるダメージの一部が軽減される状態。」・同アイコン213021で、Statusシートの確認フィールド（MaxStacks/StatusCategory/IsPermanent/CanDispel/InflictedByActor/PartyListPriority/HitEffect）も1951と完全同一のため判別不能。1197は旧仕様（TP回復）で除外。トルバドゥール/守りのサンバと同時付与不可（公式明記）。実機でタクティシャン付与時のraw IDを確認して1951/2177を絞ること。両方登録しても同時付与されなければ二重計上にはならない想定だが未確認",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/machinist/"
+    },
+    {
+      "statusId": 1821,
+      "name": "スタンダードフィニッシュ",
+      "job": "踊り子",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 5,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": true,
+      "idConfidence": "medium",
+      "effect": "与ダメージ5%上昇（条件付き）",
+      "note": "isSynergyをfalse→trueに変更し、判別材料を追記。理由は付与範囲が自身+クローズドポジション［被］のパートナーのみで、同じ付与範囲の攻めのタンゴがisSynergy=trueのため統一する（シナジーのみ表示でパートナー側に出すかは仕様上の判断）。候補ID。2105と同名・同説明・同アイコン213708で、Statusシートの確認フィールド（MaxStacks/StatusCategory/IsPermanent/CanDispel/InflictedByActor/PartyListPriority/HitEffect）も完全同一のため判別不能。2024/2113は速度短縮の説明で別効果（PvP等とみられる、推測）。条件付き: ステップ成功1回2%/2回5%、表示値は最大5%+印、効果時間60秒。フィニシングムーブ付与分は5%固定で同名ステータス。実機で踊り子自身とパートナー両方のraw IDを確認すること（自己分/パートナー分でIDが分かれている可能性は推測）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/dancer/"
+    },
+    {
+      "statusId": 2105,
+      "name": "スタンダードフィニッシュ",
+      "job": "踊り子",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 5,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": true,
+      "idConfidence": "medium",
+      "effect": "与ダメージ5%上昇（条件付き）",
+      "note": "isSynergyをfalse→trueに変更し、判別材料を追記。理由は付与範囲が自身+クローズドポジション［被］のパートナーのみで、同じ付与範囲の攻めのタンゴがisSynergy=trueのため統一する（シナジーのみ表示でパートナー側に出すかは仕様上の判断）。候補ID。1821と同名・同説明・同アイコン213708で、Statusシートの確認フィールド（MaxStacks/StatusCategory/IsPermanent/CanDispel/InflictedByActor/PartyListPriority/HitEffect）も完全同一のため判別不能。2024/2113は速度短縮の説明で別効果（PvP等とみられる、推測）。条件付き: ステップ成功1回2%/2回5%、表示値は最大5%+印、効果時間60秒。フィニシングムーブ付与分は5%固定で同名ステータス。実機で踊り子自身とパートナー両方のraw IDを確認すること（自己分/パートナー分でIDが分かれている可能性は推測）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/dancer/"
+    },
+    {
+      "statusId": 3685,
+      "name": "イマジンスカイ",
+      "job": "ピクトマンサー",
+      "category": "DamageUp",
+      "scope": "All",
+      "percent": 5,
+      "isSynergy": true,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "与ダメージ5%上昇",
+      "note": "自身と周囲のパーティメンバーの与ダメージ5%上昇・20秒（ピクトスカイを具現化するアクション。課題文の「星空のモチーフ」に対応する現行公式名はイマジンスカイ）。XIVAPI v2 Statusシート日本語名検索で同名は3685のみ、説明「与ダメージが上昇した状態」・ParamModifier=5が公式効果量と一致。付随するインスタレーション（速度）・サブトラクティブパレット実行可・スタープリズム実行可は別ステータスで対象外",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/pictomancer/"
+    },
+    {
+      "statusId": 868,
+      "name": "エノキアン",
+      "job": "黒魔道士",
+      "category": "DamageUp",
+      "scope": "Magical",
+      "percent": 27,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": true,
+      "idConfidence": "high",
+      "effect": "与魔法ダメージ27%上昇（条件付き）",
+      "note": "条件付き: 特性エノキアン（Lv56、与魔法+5%）が特性アップでLv70=10%/Lv78=15%/Lv86=22%/Lv96=27%に上昇し、アストラルファイアまたはアンブラルブリザード効果中のみ有効。表示値はLv100時点の27%+印（レベルシンク時は過大表示になる）。XIVAPI v2 Statusシート日本語名検索で同名は868のみ、説明「与魔法ダメージが上昇した状態」・IsPermanent=true・ParamModifier=5（基礎値）が判別根拠。常時付与に近い自身バフのため、シナジーのみ表示設定では除外される想定。アストラルファイア/アンブラルブリザード自体の属性別威力変化は別扱い（無視候補参照）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/blackmage/"
+    },
+    {
+      "statusId": 49,
+      "name": "強化薬",
+      "job": "共通",
+      "category": "Medicine",
+      "scope": "All",
+      "percent": 0,
+      "isSynergy": false,
+      "isEnemyDebuff": false,
+      "conditional": false,
+      "idConfidence": "high",
+      "effect": "メインステータス上昇（薬）",
+      "note": "薬品使用で付くステータス。剛力（STR）・眼力（DEX）・知力（INT）・心力（MND）・活力（VIT）の各薬は、現行最上位の宝薬G4（パッチ7.4実装）も旧グレード（幻薬等）もHQ/NQも、ステータスIDでは分かれず単一ID49に集約される（種類・HQ/NQの区別はParam側で、IDだけでは判別できない）。効果はメインステータス上昇（30秒）であり与ダメージ%ではないため、攻撃%に加算しないフラグ表示専用（percent=0、category=Medicine）。同定根拠: XIVAPI v2 Statusシート現行行49 Name=「強化薬」Description=「強化薬の効果を受けている状態。」ClassJobCategory=全クラス（英語名Medicated）。日本語名「強化薬」で同名行は49のみ",
+      "source": "https://v2.xivapi.com/api/sheet/Status?language=ja&rows=48,49&fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier,ClassJobCategory.Name / https://deepwiki.com/PunishXIV/Artisan/5.4-consumables-management （Potion=49 Medicated、HQ/NQはParam matching） / https://ff14.pw/crafter-gatherer/7138/ （パッチ7.4の剛力/眼力/活力/知力/心力の宝薬G4）"
+    }
+  ],
+  "ignoreList": [
+    {
+      "statusId": 91,
+      "name": "ディフェンダー（Defiance）",
+      "job": "戦士",
+      "effect": "タンクスタンス",
+      "reason": "戦士タンクスタンス。敵視上昇のみで軽減・与ダメ・発動率・無敵に無関係。実機で残り0.0・param=0を確認",
+      "source": "https://pastebin.com/hxAd0vyC （StatusシートID一覧 91=Defiance）/ https://jp.finalfantasyxiv.com/jobguide/warrior/"
+    },
+    {
+      "statusId": 364,
+      "name": "テレポ割引（Reduced Rates）",
+      "job": "共通",
+      "effect": "テレポ料金割引（FCアクション）",
+      "reason": "FCアクション。テレポ料金割引（param=30はIIの30%と一致）で戦闘数値に無関係",
+      "source": "https://pastebin.com/hxAd0vyC （364=Reduced Rates）/ https://game8.jp/ff14/313062"
+    },
+    {
+      "statusId": 365,
+      "name": "討伐経験値アップ（The Heat of Battle）",
+      "job": "共通",
+      "effect": "討伐経験値上昇（FCアクション）",
+      "reason": "FCアクション。討伐経験値上昇（param=10はIIの10%と一致）で戦闘数値に無関係",
+      "source": "https://pastebin.com/hxAd0vyC （365=The Heat of Battle）/ https://game8.jp/ff14/313062"
+    },
+    {
+      "statusId": 1872,
+      "name": "テンパランス（自身分）",
+      "job": "白魔道士",
+      "effect": "自身の回復魔法回復量+20%と範囲判定用ステータス",
+      "reason": "白魔道士自身の回復魔法回復量+20%と範囲判定用ステータス（20秒）。回復量上昇は仕様カテゴリ外で、軽減分は1873で計上するため二重計上防止も兼ねる。実機で残り19.6秒を確認",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/"
+    },
+    {
+      "statusId": 3881,
+      "name": "ディヴァインカレス実行可（Divine Grace）",
+      "job": "白魔道士",
+      "effect": "実行可フラグ",
+      "reason": "テンパランス追加効果（Lv100特性、30秒）。ディヴァインカレス（バリア）の実行可フラグで、バリアは仕様で表示対象外。実機で残り29.6秒を確認",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/"
+    },
+    {
+      "statusId": 3903,
+      "name": "ディヴァインカレス（Divine Caress）",
+      "job": "白魔道士",
+      "effect": "ディヴァインカレスのバリア分",
+      "reason": "白魔道士ディヴァインカレスのバリア分（回復力400相当・10秒）。バリアは仕様で表示対象外。実機で白rem=7.0・戦士rem=5.9を確認。バリア終了後の継続回復「ディヴァインカレス［回］」は別ステータスとみられ未同定",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / https://github.com/awgil/ffxiv_bossmod/blob/1391bc42/BossMod/ActionQueue/Healers/WHM.cs （SID DivineCaress=3903）"
+    },
+    {
+      "statusId": 79,
+      "name": "アイアンウィル",
+      "job": "ナイト",
+      "effect": "タンクスタンス",
+      "reason": "ナイトタンクスタンス。敵視上昇のみで対象カテゴリに無関係。同名393/2843（ParamModifier=200、CanStatusOff=false）はPvP系とみられ、既知の戦士ディフェンダー91と同型（ParamModifier=500、CanStatusOff=true、永続）の79を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/"
+    },
+    {
+      "statusId": 743,
+      "name": "グリットスタンス",
+      "job": "暗黒騎士",
+      "effect": "タンクスタンス",
+      "reason": "暗黒騎士タンクスタンス。敵視上昇のみで対象カテゴリに無関係。同名1397は旧仕様（軽減と引き換えに与ダメ低下）のため除外し、ディフェンダー91と同型の743を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/"
+    },
+    {
+      "statusId": 1833,
+      "name": "ロイヤルガード",
+      "job": "ガンブレイカー",
+      "effect": "タンクスタンス",
+      "reason": "ガンブレイカータンクスタンス。敵視上昇のみで対象カテゴリに無関係。同名392（ParamModifier=200）はPvP系とみられ、ガンブレイカー分類・ディフェンダー91と同型の1833を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/"
+    },
+    {
+      "statusId": 1175,
+      "name": "パッセージ・オブ・アームズ",
+      "job": "ナイト",
+      "effect": "自身のシールド発生側ステータス",
+      "reason": "ナイト自身のシールド発生（チャネル）側ステータス。味方の軽減分は1176で計上するため二重計上防止も兼ねる。自身のブロック発動率100%はカテゴリ外",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/"
+    },
+    {
+      "statusId": 77,
+      "name": "ブルワーク",
+      "job": "ナイト",
+      "effect": "受ける攻撃を必ずブロックする状態",
+      "reason": "受ける攻撃を必ずブロックする状態。ブロック率は仕様で表示対象外。候補は77のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/"
+    },
+    {
+      "statusId": 80,
+      "name": "かばう",
+      "job": "ナイト",
+      "effect": "対象の受ける攻撃を肩代わりする状態",
+      "reason": "対象の受ける攻撃を肩代わりする状態で、軽減%ではないため対象カテゴリ外。候補1300（1300番台はPvP系ステータスが並ぶ）と判別しきれないため実機確認要",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/"
+    },
+    {
+      "statusId": 81,
+      "name": "かばう［被］",
+      "job": "ナイト",
+      "effect": "かばわれている状態",
+      "reason": "かばわれている状態で、軽減%ではないため対象カテゴリ外。候補1301と判別しきれないため実機確認要",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/"
+    },
+    {
+      "statusId": 1857,
+      "name": "原初の猛り",
+      "job": "戦士",
+      "effect": "自身側ステータスで効果は命中時回復のみ、軽減なし",
+      "reason": "戦士自身側ステータスで効果は命中時回復のみ、軽減なし。軽減分は対象側1858と原初の血潮2679で計上する",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/"
+    },
+    {
+      "statusId": 2712,
+      "name": "疾風の計",
+      "job": "学者",
+      "effect": "疾風怒濤の計の移動速度上昇分",
+      "reason": "疾風怒濤の計の移動速度上昇分（10秒）。移動速度は対象カテゴリ外で、軽減分は怒濤の計2711で計上する。同名3092はPvP系（怒濤3093と対）とみて除外",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/"
+    },
+    {
+      "statusId": 3888,
+      "name": "オシュオンの矢",
+      "job": "占星術師",
+      "effect": "受けるHP回復効果+10%",
+      "reason": "占星カード。受けるHP回復効果+10%で回復量上昇は対象カテゴリ外。現行カード群3887〜3892の1つで説明文が公式ガイドと一致",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/"
+    },
+    {
+      "statusId": 3892,
+      "name": "ビエルゴの塔",
+      "job": "占星術師",
+      "effect": "バリア",
+      "reason": "占星カード。バリア分で仕様で表示対象外。現行カード群3887〜3892の1つで説明文が公式ガイドと一致",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/"
+    },
+    {
+      "statusId": 3891,
+      "name": "サリャクの水瓶",
+      "job": "占星術師",
+      "effect": "継続回復",
+      "reason": "占星カード。継続回復で対象カテゴリ外。現行カード群3887〜3892の1つで説明文が公式ガイドと一致",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/"
+    },
+    {
+      "statusId": 2604,
+      "name": "カルディア",
+      "job": "賢者",
+      "effect": "自身の永続ステータス",
+      "reason": "賢者自身の永続ステータス。攻撃魔法命中で対象を回復するトリガーで対象カテゴリに無関係。同名2871（PartyListPriority=0）はPvP系とみて、PartyListPriority=45の2604を採用したが実機確認要",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/"
+    },
+    {
+      "statusId": 2605,
+      "name": "カルディア［被］",
+      "job": "賢者",
+      "effect": "カルディア対象側の永続ステータス",
+      "reason": "カルディア対象側の永続ステータス。回復トリガーのみで対象カテゴリに無関係。同名2872（PartyListPriority=0）はPvP系とみて2605を採用したが実機確認要",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/"
+    },
+    {
+      "statusId": 2938,
+      "name": "ケーラコレ［回］",
+      "job": "学者",
+      "effect": "ケーラコレの継続回復分",
+      "reason": "ケーラコレの継続回復分。継続回復は対象カテゴリ外で、軽減分は2618で計上する。候補は2938のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/"
+    },
+    {
+      "statusId": 3365,
+      "name": "ホーリズム［バリア］",
+      "job": "賢者",
+      "effect": "ホーリズムのバリア分",
+      "reason": "ホーリズムのバリア分。バリアは仕様で表示対象外で、軽減分は3003で計上する。候補は3365のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/"
+    },
+    {
+      "statusId": 1182,
+      "name": "桃園結義：闘気",
+      "job": "モンク",
+      "effect": "桃園結義でパーティメンバーに付与される闘気付与確率の効果",
+      "reason": "桃園結義でパーティメンバーに付与される闘気付与確率の効果。与ダメージ上昇分は桃園結義：攻撃1185で計上済みで、こちらは対象カテゴリ外。XIVAPI Statusシート1182（モンクカテゴリ、説明がパーティ付与と一致）。同名2173はPvP行とみられ登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/monk/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 102,
+      "name": "マントラ",
+      "job": "モンク",
+      "effect": "受けるHP回復効果10%上昇",
+      "reason": "受けるHP回復効果10%上昇・15秒（パーティ）。回復量上昇は仕様カテゴリ外。XIVAPI Statusシート102（格闘士/モンクカテゴリ、説明「自身に対するHP回復効果を向上させる状態」）で同名行は他にない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/monk/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 2687,
+      "name": "疾風の極意",
+      "job": "モンク",
+      "effect": "オートアタック間隔50%短縮",
+      "reason": "オートアタック間隔50%短縮。速度系は仕様カテゴリ外。XIVAPI Statusシート2687（モンクカテゴリ、ParamModifier=-50が現行効果量と一致）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/monk/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 1180,
+      "name": "金剛の決意",
+      "job": "モンク",
+      "effect": "金剛の極意1179中に被弾すると付く継続回復",
+      "reason": "金剛の極意1179中に被弾すると付く継続回復。継続回復は仕様カテゴリ外。XIVAPI Statusシート1180（モンクカテゴリ、説明「連続してHPが回復している状態」）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/monk/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 3844,
+      "name": "ナーストレンド実行可",
+      "job": "竜騎士",
+      "effect": "実行可フラグ",
+      "reason": "紅の竜血中にナーストレンドを実行できるフラグで数値効果なし。XIVAPI Statusシート3844（竜騎士カテゴリ、説明「ナーストレンドを実行できる状態」）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/dragoon/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 488,
+      "name": "残影",
+      "job": "忍者",
+      "effect": "最大HP20%分のダメージ無効化バリア",
+      "reason": "最大HP20%分のダメージ無効化バリア・20秒。バリアは仕様で表示対象外。XIVAPI Statusシート488（全クラス、説明「一定量のダメージを無効化する状態」）。同名2011（説明「一定量のダメージを軽減する状態」）はPvP行とみられ登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/ninja/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 1954,
+      "name": "分身の術",
+      "job": "忍者",
+      "effect": "分身の追撃",
+      "reason": "ウェポンスキル実行時に分身が追撃を行う効果で、与ダメージ%上昇ではない。XIVAPI Statusシート1954（忍者カテゴリ、説明が公式ガイドと一致）。同名2010は説明文が同一だがPvP系ID帯のため登録しない（推測、実機で1954でなく2010が付く場合は差し替え）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/ninja/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 1186,
+      "name": "天地人",
+      "job": "忍者",
+      "effect": "忍術を連続実行できる状態",
+      "reason": "忍術を連続実行できる状態で数値効果なし。XIVAPI Statusシート1186（全クラス、説明「忍術を連続で実行できる状態」）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/ninja/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 497,
+      "name": "活殺自在",
+      "job": "忍者",
+      "effect": "次の忍術1回の威力30%上昇",
+      "reason": "次の忍術1回の威力30%上昇・15秒。特定アクション種別（忍術）のみの威力上昇であり、汎用の与ダメージ%として計上すると忍術以外の攻撃まで過大表示になるためDamageUpに計上しない。XIVAPI Statusシート497（全クラス、説明「忍術の威力を上昇させて実行できる状態」）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/ninja/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 1299,
+      "name": "風花",
+      "job": "侍",
+      "effect": "攻撃間隔・キャスト/リキャスト13%短縮",
+      "reason": "攻撃間隔・キャスト/リキャスト13%短縮。速度系は仕様カテゴリ外。XIVAPI Statusシート1299（全クラス、説明が速度短縮、ParamModifier=-15は旧効果量とみられる）。同名1450（説明「一定量のダメージを軽減する状態」、ParamModifier=100）はPvP行とみられ登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/samurai/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 1233,
+      "name": "明鏡止水",
+      "job": "侍",
+      "effect": "コンボ条件免除",
+      "reason": "ウェポンスキルのコンボ条件免除と天道付与で、与ダメージ%効果なし。XIVAPI Statusシート1233（全クラス、説明「ウェポンスキルのコンボ条件を満たす状態」）。同名1320（浄化・HP回復上昇の説明）はPvP行とみられ登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/samurai/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 3856,
+      "name": "天道",
+      "job": "侍",
+      "effect": "アクション変化フラグ",
+      "reason": "明鏡止水で付与され天下五剣/乱れ雪月花が天道版に変化するフラグで、与ダメージ%効果なし。XIVAPI Statusシート3856（侍カテゴリ、説明が公式ガイドと一致）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/samurai/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 2600,
+      "name": "供儀のサークル",
+      "job": "リーパー",
+      "effect": "死の供物付与の仲介",
+      "reason": "アルケインサークルでパーティメンバーに付与され、攻撃命中で付与元リーパーに死の供物を与える仲介効果。与ダメージ上昇分はアルケインサークル2599で計上済みで、こちらは対象カテゴリ外。XIVAPI Statusシート2600（リーパーカテゴリ、説明が公式ガイドと一致）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 2596,
+      "name": "守護のクレスト",
+      "job": "リーパー",
+      "effect": "アルケインクレストの最大HP10%分バリア",
+      "reason": "アルケインクレストの最大HP10%分バリア。バリアは仕様で表示対象外。XIVAPI Statusシート2596（リーパーカテゴリ、PartyListPriority=30）。同名2597も同説明のため併せて登録し、どちらが実機で付いても未知表示にならないようにする",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 2597,
+      "name": "守護のクレスト",
+      "job": "リーパー",
+      "effect": "バリア",
+      "reason": "2596と同名・同説明（バリア）の別行。判別不能のため両方登録する。バリアは仕様で表示対象外。同名2861はCanStatusOff=trueでPvP行とみられ登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 2598,
+      "name": "活性のクレスト",
+      "job": "リーパー",
+      "effect": "守護のクレストのバリア消滅時に付く継続回復",
+      "reason": "守護のクレストのバリア消滅時に付く継続回復。継続回復は仕様カテゴリ外。XIVAPI Statusシート2598（リーパーカテゴリ、説明「連続してHPが回復している状態」）。同名2862はPvP行とみられ登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 2593,
+      "name": "レムール",
+      "job": "リーパー",
+      "effect": "憑依状態",
+      "reason": "レムールシュラウドの憑依状態で、公式ガイドに与ダメージ%の記載なし。XIVAPI Statusシート2593（リーパーカテゴリ、説明「自身にアヴァターを憑依させている状態」）。同名2863はPvP行とみられ登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 3669,
+      "name": "疾速",
+      "job": "ヴァイパー",
+      "effect": "攻撃間隔・キャスト/リキャスト15%短縮",
+      "reason": "攻撃間隔・キャスト/リキャスト15%短縮。速度系は仕様カテゴリ外。XIVAPI Statusシート3669（ヴァイパーカテゴリ、ParamModifier=-15が現行効果量と一致）。同名4121（ParamModifier=100）はPvP行とみられ登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/viper/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 1823,
+      "name": "クローズドポジション",
+      "job": "踊り子",
+      "effect": "パートナー指定（仲介）",
+      "reason": "踊り子自身に永続付与されるパートナー指定ステータスで、数値効果なし（効果はスタンダードフィニッシュ/癒やしのワルツ/攻めのタンゴ/フィニシングムーブ実行時にパートナーへ同効果を付与する仲介のみで、各効果は別ステータスで計上）。XIVAPI v2 StatusシートでIsPermanent=true・InflictedByActor=true・PartyListPriority=100を確認。同名2026はPartyListPriority=0でPvP等とみられるため登録しない（推測）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/dancer/ / https://v2.xivapi.com/api/sheet/Status?language=ja&rows=1823,2026&fields=Name,Description,IsPermanent,InflictedByActor,PartyListPriority"
+    },
+    {
+      "statusId": 1824,
+      "name": "クローズドポジション［被］",
+      "job": "踊り子",
+      "effect": "パートナー被指定（仲介）",
+      "reason": "パートナーに永続付与される被指定ステータスで、数値効果なし（踊り子の特定アクション実行時に同効果を受ける仲介のみで、各効果は別ステータスで計上）。XIVAPI v2 StatusシートでIsPermanent=true・InflictedByActor=true・PartyListPriority=100を確認。同名2027はPartyListPriority=0でPvP等とみられるため登録しない（推測）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/dancer/ / https://v2.xivapi.com/api/sheet/Status?language=ja&rows=1824,2027&fields=Name,Description,IsPermanent,InflictedByActor,PartyListPriority"
+    },
+    {
+      "statusId": 173,
+      "name": "アストラルファイア",
+      "job": "黒魔道士",
+      "effect": "極性状態",
+      "reason": "黒魔道士の極性状態（1スタック）。火属性魔法の威力上昇・氷属性魔法の威力減少とMP収支変化であり、与魔法ダメージ全般への%バフではないためDamageUpに計上しない（計上すると雷・無属性魔法まで過大表示になる）。XIVAPI v2日本語名検索で説明文により判別（同名3212は説明が「ファイガを実行できる状態」でPvP用とみられ登録しない）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/blackmage/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 174,
+      "name": "アストラルファイアII",
+      "job": "黒魔道士",
+      "effect": "極性状態",
+      "reason": "黒魔道士の極性状態（2スタック）。173と同じく属性別威力変化・MP収支であり与魔法全般の%バフではない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/blackmage/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 175,
+      "name": "アストラルファイアIII",
+      "job": "黒魔道士",
+      "effect": "極性状態",
+      "reason": "黒魔道士の極性状態（3スタック、Lv100の通常状態）。火属性威力+80%・氷属性威力-30%等は属性限定の威力変化で、与魔法全般の%バフではないため計上しない。エノキアン868分のみDamageUpに計上する",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/blackmage/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 176,
+      "name": "アンブラルブリザード",
+      "job": "黒魔道士",
+      "effect": "極性状態",
+      "reason": "黒魔道士の極性状態（1スタック）。MP回復と属性別威力減少であり対象カテゴリ外。同名3214は説明が実行可系でPvP用とみられ登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/blackmage/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 177,
+      "name": "アンブラルブリザードII",
+      "job": "黒魔道士",
+      "effect": "極性状態",
+      "reason": "黒魔道士の極性状態（2スタック）。176と同じく対象カテゴリ外",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/blackmage/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 178,
+      "name": "アンブラルブリザードIII",
+      "job": "黒魔道士",
+      "effect": "極性状態",
+      "reason": "黒魔道士の極性状態（3スタック）。MP回復・火属性威力減少等で対象カテゴリ外",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/blackmage/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 737,
+      "name": "黒魔紋",
+      "job": "黒魔道士",
+      "effect": "黒魔紋を生成している状態",
+      "reason": "黒魔紋を生成している状態。効果自体は速度（キャスト/リキャスト短縮）で仕様カテゴリ外。XIVAPI v2日本語名検索で737=生成状態、738=効果状態と説明文で判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/blackmage/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 738,
+      "name": "黒魔紋：効果",
+      "job": "黒魔道士",
+      "effect": "キャスト/リキャスト15%短縮",
+      "reason": "オートアタック間隔・魔法キャストタイム・リキャストタイム15%短縮。速度カテゴリは仕様で表示対象外。XIVAPI ParamModifier=-15が公式の15%短縮と一致",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/blackmage/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 168,
+      "name": "マバリア",
+      "job": "黒魔道士",
+      "effect": "自身への最大HP30%分バリア",
+      "reason": "黒魔道士自身への最大HP30%分バリア（20秒）。バリアは仕様で表示対象外（軽減%ではない）。XIVAPI v2日本語名検索で同名は168のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/blackmage/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 2702,
+      "name": "守りの光",
+      "job": "召喚士",
+      "effect": "自身への最大HP20%分バリア",
+      "reason": "召喚士自身への最大HP20%分バリア（30秒）。バリアは仕様で表示対象外。同名3224は説明文が異なりPvP用とみられるため登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/summoner / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 3228,
+      "name": "トランス・バハムート",
+      "job": "召喚士",
+      "effect": "アクション変化（実行可）",
+      "reason": "現行公式ではアクション変化（アストラルインパルス/デスフレア実行可）のみで与ダメージ%上昇の記載なし。XIVAPI説明「アストラルインパルスおよびデスフレアを実行できる状態」・ParamModifier=0。同名808は説明「与魔法ダメージが上昇」・ParamModifier=10の旧仕様行とみられ、現行PvEでは使われない想定のため登録しない（実機で808が出たら再検討）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/summoner / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 3229,
+      "name": "トランス・フェニックス",
+      "job": "召喚士",
+      "effect": "アクション変化（実行可）",
+      "reason": "アクション変化（霊泉の炎/煉獄の炎実行可）のみで与ダメージ%上昇なし。XIVAPI v2日本語名検索で同名は3229のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/summoner / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 1971,
+      "name": "マナフィケーション",
+      "job": "赤魔道士",
+      "effect": "魔法剣コンボ射程延長・実行可",
+      "reason": "現行公式（Patch 7.5、Lv100）では魔法剣コンボの射程延長・魔法剣コンボ実行可・プリフルジェンス実行可のみで、旧仕様の与魔法ダメージ上昇は存在しない。XIVAPI説明も射程延長のみ・ParamModifier=0。XIVAPI v2日本語名検索で同名は1971のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/redmage/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 3686,
+      "name": "テンペラコート",
+      "job": "ピクトマンサー",
+      "effect": "自身への最大HP20%分バリア",
+      "reason": "ピクトマンサー自身への最大HP20%分バリア（10秒）。バリアは仕様で表示対象外。同名4114は後発の重複行（PvP用とみられる）で登録しない。3686はイマジンスカイ3685と連番のDawntrail実装帯",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/pictomancer/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 3687,
+      "name": "テンペラグラッサ",
+      "job": "ピクトマンサー",
+      "effect": "自身と周囲のパーティメンバーへの最大HP10%分バリア",
+      "reason": "自身と周囲のパーティメンバーへの最大HP10%分バリア（10秒）。バリアは仕様で表示対象外。同名4115は重複行で登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/pictomancer/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 3689,
+      "name": "インスタレーション［被］",
+      "job": "ピクトマンサー",
+      "effect": "キャスト/リキャスト25%短縮",
+      "reason": "イマジンスカイの空間アート内での色魔法・スタープリズムのキャスト/リキャスト25%短縮。速度カテゴリは仕様で表示対象外。XIVAPI説明文で判別（3688インスタレーションは空間アート展開状態で、付与先が未確認のため登録しない）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/pictomancer/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 3684,
+      "name": "スマッジ",
+      "job": "ピクトマンサー",
+      "effect": "移動速度上昇",
+      "reason": "移動速度上昇（5秒）。移動速度は仕様で表示対象外。同名4113は重複行で登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/pictomancer/ / XIVAPI v2 Statusシート日本語名検索"
+    },
+    {
+      "statusId": 2624,
+      "name": "プライマルレンド実行可（Primal Rend Ready）",
+      "job": "戦士",
+      "effect": "実行可フラグ",
+      "reason": "原初の解放実行時に付与される実行可フラグ（30秒）で数値効果なし。実機で戦士に未知表示。XIVAPI Statusシート2624（戦士カテゴリ、説明「プライマルレンドを実行できる状態」、同名行はこの1件のみ）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/ / XIVAPI v2 Statusシート行2624"
+    },
+    {
+      "statusId": 2663,
+      "name": "原初の覚悟（Inner Strength）",
+      "job": "戦士",
+      "effect": "状態異常・ノックバック無効",
+      "reason": "原初の解放の追加効果（15秒）。スタン・睡眠・バインド・ヘヴィおよび一部を除くノックバックと引き寄せを無効化するが、ダメージ無効（無敵）ではなく軽減・与ダメ・発動率にも無関係。実機で戦士に未知表示。XIVAPI Statusシート2663の説明が公式効果文と一致",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/ / XIVAPI v2 Statusシート行2663"
+    },
+    {
+      "statusId": 1457,
+      "name": "シェイクオフ（Shake It Off）",
+      "job": "戦士",
+      "effect": "自身と周囲のパーティメンバーへの最大HP15%分バリア",
+      "reason": "自身と周囲のパーティメンバーへの最大HP15%分バリア（30秒、スリル・オブ・バトル/ダムネーション/原初の血気の解除で1つにつき+2%）。被ダメージ%軽減ではないため軽減計算に入れない。バリアは仕様で表示対象外。継続回復分は2108で別途無視。実機で戦士に未知表示",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/ / XIVAPI v2 Statusシート行1457"
+    },
+    {
+      "statusId": 2108,
+      "name": "シェイクオフ［被］（Shake It Off (Over Time)）",
+      "job": "戦士",
+      "effect": "シェイクオフの追加効果で対象のHP継続回復",
+      "reason": "シェイクオフの追加効果で対象のHP継続回復（回復力100、15秒）。回復は仕様カテゴリ外で、バリア分1457と合わせて無視する。実機で戦士に未知表示。XIVAPI Statusシート2108（説明「連続してＨＰが回復している状態」）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/ / XIVAPI v2 Statusシート行2108"
+    },
+    {
+      "statusId": 2680,
+      "name": "原初の血煙（Stem the Tide）",
+      "job": "戦士",
+      "effect": "バリア",
+      "reason": "原初の血気（自身）/原初の猛り（対象）の追加効果で回復力400相当のバリア（20秒）。バリアは仕様で表示対象外。軽減分は本体2678/1858と原初の血潮2679で計上済みのため二重計上防止も兼ねる。実機で戦士に未知表示",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/ / XIVAPI v2 Statusシート行2680"
+    },
+    {
+      "statusId": 87,
+      "name": "スリル・オブ・バトル（Thrill of Battle）",
+      "job": "戦士",
+      "effect": "自身の最大HP+20%・受けるHP回復効果+20%",
+      "reason": "自身の最大HP+20%・受けるHP回復効果+20%（10秒）。軽減ではなく最大HP/回復量上昇で仕様のカテゴリ外。実機で戦士に未知表示され、PvE側は同名3185ではなく87と確定。XIVAPI Statusシート87の説明が公式効果文と一致",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/ / XIVAPI v2 Statusシート行87"
+    },
+    {
+      "statusId": 1209,
+      "name": "アームズレングス（Arm's Length）",
+      "job": "タンク",
+      "effect": "ノックバック・引き寄せ無効",
+      "reason": "タンクのロールアクション。一部を除くノックバックと引き寄せを無効化（6秒）し、物理攻撃を受けた際に攻撃者へ20%スロウを付与する。無敵ではなく、スロウも敵の与ダメージを下げないため仕様カテゴリ外。実機で戦士に未知表示（画面のアームズレングス表示と整合）。同名1984/2172は説明文がPvP版の型のため登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/ / XIVAPI v2 Statusシート行1209"
+    },
+    {
+      "statusId": 3847,
+      "name": "ゴアブレード実行可",
+      "job": "ナイト",
+      "effect": "実行可フラグ",
+      "reason": "ナイト。ファイト・オア・フライトの追加効果で付与される実行可フラグ（30秒）で数値効果なし。与ダメージ上昇分はファイト・オア・フライト76で計上済み。XIVAPIで同名は3847のみ（ナイトカテゴリ、説明「ゴアブレードを実行できる状態」）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/ / XIVAPI v2 Statusシート日本語名検索「ゴアブレード実行可」"
+    },
+    {
+      "statusId": 2673,
+      "name": "神聖魔法効果アップ",
+      "job": "ナイト",
+      "effect": "特定アクション威力上昇",
+      "reason": "ナイト。次に実行する1回のホーリースピリット/ホーリーサークルの威力上昇と詠唱無し化であり、特定アクションのみの威力上昇のため汎用の与ダメージ%として計上しない。XIVAPIで同名は2673のみ（説明が公式ガイドと一致）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/ / XIVAPI v2 Statusシート日本語名検索「神聖魔法効果アップ」"
+    },
+    {
+      "statusId": 248,
+      "name": "サークル・オブ・ドゥーム",
+      "job": "ナイト",
+      "effect": "継続ダメージ",
+      "reason": "ナイト。敵に付与される継続ダメージ（威力30・15秒）で、敵デバフ型軽減ではないためカテゴリ外。XIVAPIで同名は248のみ（説明「ＨＰが徐々に失われる状態」、ParamModifier=30が威力と一致）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/ / XIVAPI v2 Statusシート日本語名検索「サークル・オブ・ドゥーム」"
+    },
+    {
+      "statusId": 1362,
+      "name": "ディヴァインヴェール",
+      "job": "ナイト",
+      "effect": "自身と周囲のパーティメンバーへの最大HP10%分バリア＋回復",
+      "reason": "ナイト。自身と周囲のパーティメンバーへの最大HP10%分バリア（30秒）＋回復。バリアは表示対象外で軽減%ではない。XIVAPI同名3行のうち1362（PartyListPriority=30、バリア型説明）が現行PvE。726は回復魔法で発動する旧仕様の説明、2168はCanStatusOff=trueでバリア消滅時に周囲へ付与するPvP型説明のため登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/ / XIVAPI v2 Statusシート日本語名検索「ディヴァインヴェール」"
+    },
+    {
+      "statusId": 1902,
+      "name": "ロイエ実行可",
+      "job": "ナイト",
+      "effect": "実行可フラグ",
+      "reason": "ナイト。ロイヤルアソリティのコンボボーナスで付与される実行可フラグ（30秒）で数値効果なし。XIVAPI同名2015はCanStatusOff=trueのPvP系重複行とみられ、CanStatusOff=falseの1902を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/ / XIVAPI v2 Statusシート日本語名検索「ロイエ実行可」"
+    },
+    {
+      "statusId": 2676,
+      "name": "ナイトの加護",
+      "job": "ナイト",
+      "effect": "ホーリーシェルトロン/インターベンションの追加効果の継続回復",
+      "reason": "ナイト。ホーリーシェルトロン/インターベンションの追加効果の継続回復（回復力250・12秒）。継続回復はカテゴリ外で、軽減分は2674/2675/1174で計上済み。XIVAPIで同名は2676のみ（説明「連続してＨＰが回復している状態」）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/ / XIVAPI v2 Statusシート日本語名検索「ナイトの加護」"
+    },
+    {
+      "statusId": 1368,
+      "name": "レクイエスカット",
+      "job": "ナイト",
+      "effect": "特定アクション威力上昇・詠唱無し",
+      "reason": "ナイト。魔法の詠唱無し化とホーリースピリット/ホーリーサークル/コンフィテオル系など特定アクションの威力上昇（4スタック・30秒）であり、汎用の与ダメージ%ではないため計上しない。XIVAPI同名1369はMP消費無しを含むPvP型説明のため除外し、MaxStacks=4が公式ガイドと一致する1368を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/ / XIVAPI v2 Statusシート日本語名検索「レクイエスカット」"
+    },
+    {
+      "statusId": 3019,
+      "name": "コンフィテオル実行可",
+      "job": "ナイト",
+      "effect": "実行可フラグ",
+      "reason": "ナイト。レクイエスカット/インペラトルの追加効果で付与される実行可フラグ（30秒）で数値効果なし。XIVAPI同名3028はCanStatusOff=trueのPvP系重複行とみられ、3019を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/ / XIVAPI v2 Statusシート日本語名検索「コンフィテオル実行可」"
+    },
+    {
+      "statusId": 3827,
+      "name": "ゲベート実行可",
+      "job": "ナイト",
+      "effect": "実行可フラグ",
+      "reason": "ナイト。ロイエ実行後に付与される実行可フラグ（30秒）で数値効果なし。XIVAPI同名4281はCanStatusOff=trueの428x番台重複行（PvP系とみられる）で、3827はエクストリームガード3829等と連なるDawntrail PvE帯のため3827を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/ / XIVAPI v2 Statusシート日本語名検索「ゲベート実行可」"
+    },
+    {
+      "statusId": 3828,
+      "name": "グラブカッマー実行可",
+      "job": "ナイト",
+      "effect": "実行可フラグ",
+      "reason": "ナイト。ゲベート実行後に付与される実行可フラグ（30秒）で数値効果なし。XIVAPI同名4282はCanStatusOff=trueの428x番台重複行（PvP系とみられる）のため、Dawntrail PvE帯の3828を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/ / XIVAPI v2 Statusシート日本語名検索「グラブカッマー実行可」"
+    },
+    {
+      "statusId": 3831,
+      "name": "ブレード・オブ・オナー実行可",
+      "job": "ナイト",
+      "effect": "実行可フラグ",
+      "reason": "ナイト。ブレード・オブ・ヴァラー実行後に付与される実行可フラグ（30秒）で数値効果なし。XIVAPIで同名は3831のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/paladin/ / XIVAPI v2 Statusシート日本語名検索「ブレード・オブ・オナー実行可」"
+    },
+    {
+      "statusId": 1897,
+      "name": "原初の混沌",
+      "job": "戦士",
+      "effect": "アクション変化フラグ",
+      "reason": "戦士。ウォークライの追加効果で付与され、インナービースト50以上でフェルクリーヴ/デシメートがインナーカオス/カオティックサイクロンに変化するフラグ（30秒）で、与ダメージ%・発動率効果なし。XIVAPIで同名は1897のみ（戦士カテゴリ、説明が公式ガイドと一致）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/ / XIVAPI v2 Statusシート日本語名検索「原初の混沌」"
+    },
+    {
+      "statusId": 2681,
+      "name": "エクリブリウム",
+      "job": "戦士",
+      "effect": "エクリブリウムの追加効果の継続回復",
+      "reason": "戦士。エクリブリウムの追加効果の継続回復（回復力200・15秒）。継続回復はカテゴリ外。XIVAPIで同名は2681のみ（説明「連続してＨＰが回復している状態」）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/ / XIVAPI v2 Statusシート日本語名検索「エクリブリウム」"
+    },
+    {
+      "statusId": 3833,
+      "name": "原初の鼓動",
+      "job": "戦士",
+      "effect": "原初の解放中にフェルクリーヴ/デシメート命中で蓄積するスタック表示",
+      "reason": "戦士。原初の解放中にフェルクリーヴ/デシメート命中で蓄積するスタック表示（最大3）で数値効果なし。XIVAPI同名4287はCanStatusOff=true・ExclusionGroup=168の428x番台重複行（PvP系とみられる）で、3833はダムネーション3832・ルイネーター実行可3834と連なるDawntrail PvE帯のため3833を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/ / XIVAPI v2 Statusシート日本語名検索「原初の鼓動」"
+    },
+    {
+      "statusId": 3901,
+      "name": "原初の激震実行可",
+      "job": "戦士",
+      "effect": "実行可フラグ",
+      "reason": "戦士。原初の鼓動3スタックで変化する実行可フラグで数値効果なし。XIVAPI同名4286はCanStatusOff=trueの428x番台重複行（PvP系とみられる）で、3901はダムネーション［被］3900・シャドウヴィジル［被］3902と連なるDawntrail PvE帯のため3901を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/ / XIVAPI v2 Statusシート日本語名検索「原初の激震実行可」"
+    },
+    {
+      "statusId": 3834,
+      "name": "ルイネーター実行可",
+      "job": "戦士",
+      "effect": "実行可フラグ",
+      "reason": "戦士。プライマルレンド実行後に付与される実行可フラグ（20秒）で数値効果なし。XIVAPI同名4285はCanStatusOff=trueの428x番台重複行（PvP系とみられる）で、3834は原初の鼓動3833・シャドウヴィジル3835と連なるDawntrail PvE帯のため3834を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/ / XIVAPI v2 Statusシート日本語名検索「ルイネーター実行可」"
+    },
+    {
+      "statusId": 3900,
+      "name": "ダムネーション［被］",
+      "job": "戦士",
+      "effect": "継続回復",
+      "reason": "戦士。ダムネーションの追加効果で、被弾か効果時間経過後に付く継続回復（回復力300・15秒）。継続回復はカテゴリ外で、軽減分はダムネーション3832で計上済み。XIVAPIで同名は3900のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/ / XIVAPI v2 Statusシート日本語名検索「ダムネーション［被］」"
+    },
+    {
+      "statusId": 88,
+      "name": "ホルムギャング（敵側・移動封じ）",
+      "job": "戦士",
+      "effect": "移動封じ（敵側）",
+      "reason": "戦士。ホルムギャングを敵対象で実行した際に対象へ付く移動封じで、敵デバフ型軽減ではないためカテゴリ外。自身の無敵分は409で計上済み。XIVAPI同名1304は戦士カテゴリ・CanStatusOff=trueで移動封じと無敵を併記するPvP型説明のため除外し、移動封じのみの88（PartyListPriority=100）を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/warrior/ / XIVAPI v2 Statusシート日本語名検索「ホルムギャング」"
+    },
+    {
+      "statusId": 742,
+      "name": "ブラッドウェポン",
+      "job": "暗黒騎士",
+      "effect": "ウェポンスキル/魔法命中でMP回復とブラックブラッド上昇",
+      "reason": "暗黒騎士。ウェポンスキル/魔法命中でMP回復とブラックブラッド上昇（3スタック・15秒）であり、与ダメージ%効果なし。ブラッドデリリアム実行時にも付与される。XIVAPIで同名は742のみ（MaxStacks=5と説明は旧仕様寄りだが候補はこの行のみ）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/ / XIVAPI v2 Statusシート日本語名検索「ブラッドウェポン」"
+    },
+    {
+      "statusId": 3836,
+      "name": "ブラッドデリリアム",
+      "job": "暗黒騎士",
+      "effect": "実行可フラグ",
+      "reason": "暗黒騎士。レッドデリリアム/インペイルメントを実行できる状態（3スタック・15秒）で、与ダメージ%効果なし。XIVAPI同名1996はCanStatusOff=trueでブラックブラッド消費0のみのPvP型説明のため除外。3836は説明が現行コンボと一致しDawntrail PvE帯",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/ / XIVAPI v2 Statusシート日本語名検索「ブラッドデリリアム」"
+    },
+    {
+      "statusId": 1972,
+      "name": "ブラッドデリリアム（Lv96未満想定）",
+      "job": "暗黒騎士",
+      "effect": "実行可フラグ",
+      "reason": "暗黒騎士。ブラッドスピラー/クワイタスをブラックブラッド消費無しで実行できる状態という説明の行で、与ダメージ%効果なし。現行Lv100は3836とみられるが、レベルシンク時（レッドデリリアム修得前）にこちらが付く可能性があるため併せて登録する（推測。実機で付かないことが分かれば削除可）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/ / XIVAPI v2 Statusシート日本語名検索「ブラッドデリリアム」"
+    },
+    {
+      "statusId": 1178,
+      "name": "ブラックナイト",
+      "job": "暗黒騎士",
+      "effect": "自身またはパーティメンバーへの最大HP25%分バリア",
+      "reason": "暗黒騎士。自身またはパーティメンバーへの最大HP25%分バリア（7秒）。バリアは表示対象外で軽減%ではない。XIVAPI同名1308はCanStatusOff=true・PartyListPriority=0のPvP系重複行とみられ、PartyListPriority=60の1178を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/ / XIVAPI v2 Statusシート日本語名検索「ブラックナイト」"
+    },
+    {
+      "statusId": 752,
+      "name": "ダークアーツ",
+      "job": "暗黒騎士",
+      "effect": "実行可フラグ",
+      "reason": "暗黒騎士。ブラックナイトのバリアが完全に吸収されて消滅すると付与され、MPの代わりに消費して漆黒の波動/漆黒の剣を実行できるフラグで数値効果なし。XIVAPI同名3034はHP消費無しでシャドウブリンガーを実行できるというPvP型説明のため除外し752を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/ / XIVAPI v2 Statusシート日本語名検索「ダークアーツ」"
+    },
+    {
+      "statusId": 749,
+      "name": "ソルトアース",
+      "job": "暗黒騎士",
+      "effect": "ダメージエリアを発生させている状態",
+      "reason": "暗黒騎士。ダメージエリアを発生させている状態（15秒）で、軽減・与ダメージ%効果なし。XIVAPI同名3036/3037は30xx番台で、3037は被ダメージ軽減と継続回復を含むPvP型説明のため登録せず、無属性ダメージエリアの説明が公式ガイドと一致する749を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/ / XIVAPI v2 Statusシート日本語名検索「ソルトアース」"
+    },
+    {
+      "statusId": 3837,
+      "name": "ディセスティーム実行可",
+      "job": "暗黒騎士",
+      "effect": "実行可フラグ",
+      "reason": "暗黒騎士。影身具現の追加効果で付与される実行可フラグ（30秒）で数値効果なし。XIVAPI同名4290はCanStatusOff=trueの428x番台重複行（PvP系とみられる）のため、Dawntrail PvE帯の3837を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/ / XIVAPI v2 Statusシート日本語名検索「ディセスティーム実行可」"
+    },
+    {
+      "statusId": 3902,
+      "name": "シャドウヴィジル［被］",
+      "job": "暗黒騎士",
+      "effect": "シャドウヴィジルの追加効果で",
+      "reason": "暗黒騎士。シャドウヴィジルの追加効果で、HPが50%を下回るか効果時間経過で回復が発動するトリガー（20秒）。回復系でカテゴリ外、軽減分はシャドウヴィジル3835で計上済み。XIVAPIで同名は3902のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/darkknight/ / XIVAPI v2 Statusシート日本語名検索「シャドウヴィジル［被］」"
+    },
+    {
+      "statusId": 3886,
+      "name": "ソニックブレイク実行可",
+      "job": "ガンブレイカー",
+      "effect": "実行可フラグ",
+      "reason": "ガンブレイカー。ノー・マーシーの追加効果で付与される実行可フラグ（30秒）で数値効果なし。与ダメージ上昇分はノー・マーシー1831で計上済み。XIVAPIで同名は3886のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/ / XIVAPI v2 Statusシート日本語名検索「ソニックブレイク実行可」"
+    },
+    {
+      "statusId": 1898,
+      "name": "ブルータルシェル",
+      "job": "ガンブレイカー",
+      "effect": "ブルータルシェルのコンボ成功時に付くバリア",
+      "reason": "ガンブレイカー。ブルータルシェルのコンボ成功時に付くバリア（回復量の100%分・30秒）。ハート・オブ・ストーン/コランダムでパーティメンバーへ移る場合も同じステータスとみられる。バリアは表示対象外。XIVAPI同名1997はCanStatusOff=true・PartyListPriority=0のPvP系重複行とみられ、PartyListPriority=30の1898を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/ / XIVAPI v2 Statusシート日本語名検索「ブルータルシェル」"
+    },
+    {
+      "statusId": 2686,
+      "name": "ハイパーヴェロシティ実行可",
+      "job": "ガンブレイカー",
+      "effect": "実行可フラグ",
+      "reason": "ガンブレイカー。バーストストライク実行後に付与される実行可フラグ（10秒）で数値効果なし。XIVAPI同名3041はCanStatusOff=trueの30xx番台重複行（PvP系とみられる）のため2686を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/ / XIVAPI v2 Statusシート日本語名検索「ハイパーヴェロシティ実行可」"
+    },
+    {
+      "statusId": 1835,
+      "name": "オーロラ",
+      "job": "ガンブレイカー",
+      "effect": "対象の継続回復",
+      "reason": "ガンブレイカー。対象の継続回復（回復力300・18秒）。継続回復はカテゴリ外。XIVAPI同名2065はCanStatusOff=true・PartyListPriority=0のPvP系重複行とみられ、PartyListPriority=5の1835を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/ / XIVAPI v2 Statusシート日本語名検索「オーロラ」"
+    },
+    {
+      "statusId": 1837,
+      "name": "ソニックブレイク",
+      "job": "ガンブレイカー",
+      "effect": "継続ダメージ",
+      "reason": "ガンブレイカー。敵に付与される継続ダメージ（威力120・15秒）で、敵デバフ型軽減ではないためカテゴリ外。XIVAPIで同名は1837のみ（説明「ＨＰが徐々に失われる状態」）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/ / XIVAPI v2 Statusシート日本語名検索「ソニックブレイク」"
+    },
+    {
+      "statusId": 1842,
+      "name": "ジャギュラーリップ実行可",
+      "job": "ガンブレイカー",
+      "effect": "実行可フラグ",
+      "reason": "ガンブレイカー。ビートファング実行後に付与される実行可フラグ（10秒）で数値効果なし。XIVAPI同名2002はCanStatusOff=trueの20xx番台重複行（PvP系とみられる）のため1842を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/ / XIVAPI v2 Statusシート日本語名検索「ジャギュラーリップ実行可」"
+    },
+    {
+      "statusId": 1843,
+      "name": "アブドメンテアー実行可",
+      "job": "ガンブレイカー",
+      "effect": "実行可フラグ",
+      "reason": "ガンブレイカー。サベッジクロウ実行後に付与される実行可フラグ（10秒）で数値効果なし。XIVAPI同名2003はCanStatusOff=trueの20xx番台重複行（PvP系とみられる）のため1843を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/ / XIVAPI v2 Statusシート日本語名検索「アブドメンテアー実行可」"
+    },
+    {
+      "statusId": 1844,
+      "name": "アイガウジ実行可",
+      "job": "ガンブレイカー",
+      "effect": "実行可フラグ",
+      "reason": "ガンブレイカー。ウィケッドタロン実行後に付与される実行可フラグ（10秒）で数値効果なし。XIVAPI同名2004はCanStatusOff=trueの20xx番台重複行（PvP系とみられる）のため1844を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/ / XIVAPI v2 Statusシート日本語名検索「アイガウジ実行可」"
+    },
+    {
+      "statusId": 1838,
+      "name": "バウショック",
+      "job": "ガンブレイカー",
+      "effect": "継続ダメージ",
+      "reason": "ガンブレイカー。敵に付与される継続ダメージ（威力60・15秒）で、敵デバフ型軽減ではないためカテゴリ外。XIVAPIで同名は1838のみ（説明「ＨＰが徐々に失われる状態」）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/ / XIVAPI v2 Statusシート日本語名検索「バウショック」"
+    },
+    {
+      "statusId": 3839,
+      "name": "フェイテッドブランド実行可",
+      "job": "ガンブレイカー",
+      "effect": "実行可フラグ",
+      "reason": "ガンブレイカー。フェイテッドサークル実行後に付与される実行可フラグ（10秒）で数値効果なし。XIVAPI同名4293はCanStatusOff=trueの428x番台重複行（PvP系とみられる）のため、Dawntrail PvE帯の3839を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/ / XIVAPI v2 Statusシート日本語名検索「フェイテッドブランド実行可」"
+    },
+    {
+      "statusId": 5051,
+      "name": "ブラッドソイル",
+      "job": "ガンブレイカー",
+      "effect": "ブラッドソイル実行でソイルの最大スタック数が一時的に6へ増加する状態",
+      "reason": "ガンブレイカー。ブラッドソイル実行でソイルの最大スタック数が一時的に6へ増加する状態（30秒）であり、ゲージ系で数値効果なし。XIVAPIで同名は5051のみ（説明「一時的にソイルの最大スタック数が増加する状態」が公式ガイドと一致）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/ / XIVAPI v2 Statusシート日本語名検索「ブラッドソイル」"
+    },
+    {
+      "statusId": 3840,
+      "name": "ハートコンボ実行可",
+      "job": "ガンブレイカー",
+      "effect": "実行可フラグ",
+      "reason": "ガンブレイカー。ブラッドソイルの追加効果で付与される実行可フラグ（30秒、ライズ・オブ・ハート用）で数値効果なし。XIVAPI同名4292はCanStatusOff=trueの428x番台重複行（PvP系とみられる）のため、Dawntrail PvE帯の3840を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/ / XIVAPI v2 Statusシート日本語名検索「ハートコンボ実行可」"
+    },
+    {
+      "statusId": 2685,
+      "name": "カタルシス・オブ・コランダム",
+      "job": "ガンブレイカー",
+      "effect": "ハート・オブ・コランダムの追加効果で",
+      "reason": "ガンブレイカー。ハート・オブ・コランダムの追加効果で、HPが50%以下に減少するか効果時間経過で回復が発動するトリガー（20秒）。回復系でカテゴリ外、軽減分は2683/4295と2684で計上済み。XIVAPI同名4296はCanStatusOff=true・PartyListPriority=0の428x番台重複行（PvP系とみられる）のため、PartyListPriority=60の2685を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/gunbreaker/ / XIVAPI v2 Statusシート日本語名検索「カタルシス・オブ・コランダム」"
+    },
+    {
+      "statusId": 155,
+      "name": "ケアルラ効果アップ",
+      "job": "白魔道士",
+      "effect": "ケアルの追加効果で次回ケアルラ消費MP0",
+      "reason": "白魔道士。ケアルの追加効果で次回ケアルラ消費MP0（15秒）。MP消費軽減はカテゴリ外。説明文が公式ガイドと一致し同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"ケアルラ効果アップ\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 157,
+      "name": "神速魔",
+      "job": "白魔道士",
+      "effect": "攻撃間隔・キャスト/リキャスト20%短縮",
+      "reason": "白魔道士。攻撃間隔・キャスト/リキャスト20%短縮（15秒）。速度系はカテゴリ外。同名行はこの1件のみ（ParamModifier=-15は旧効果量とみられる）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"神速魔\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 158,
+      "name": "リジェネ",
+      "job": "白魔道士",
+      "effect": "対象HP継続回復",
+      "reason": "白魔道士。対象HP継続回復（18秒）。継続回復はカテゴリ外。PartyListPriority=5・CanStatusOff=falseで、同名1330（Priority=0・CanStatusOff=true、1300番台PvP系）と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"リジェネ\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 150,
+      "name": "メディカラ",
+      "job": "白魔道士",
+      "effect": "メディカラの継続回復分",
+      "reason": "白魔道士。メディカラの継続回復分（15秒）。継続回復はカテゴリ外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"メディカラ\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1911,
+      "name": "アサイラム",
+      "job": "白魔道士",
+      "effect": "自身の地面設置側ステータス",
+      "reason": "白魔道士自身の地面設置側ステータス（24秒）。味方への回復効果上昇分は1912で別途無視し、軽減効果はない。アサイラム：効果1912と連番で現行特性（回復効果上昇）と対になるため、同名739（旧行とみられる）ではなく1911を採用",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名部分検索（Name~\"アサイラム\"）で同名・派生行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1912,
+      "name": "アサイラム：効果",
+      "job": "白魔道士",
+      "effect": "受けるHP回復効果+10%",
+      "reason": "アサイラム範囲内の味方に付く受けるHP回復効果+10%（範囲内再付与型、IsPermanent=true、ParamModifier=10が公式と一致）。回復量上昇はカテゴリ外。同名行はこの1件のみ。継続回復分もこの範囲内ステータスに含まれるとみられる",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名部分検索（Name~\"アサイラム\"）で同名・派生行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1217,
+      "name": "シンエアー",
+      "job": "白魔道士",
+      "effect": "次の1回アクション消費MP0",
+      "reason": "白魔道士。次の1回アクション消費MP0（12秒）。MP消費軽減はカテゴリ外。説明文が公式ガイドと一致し同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"シンエアー\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1218,
+      "name": "ディヴァインベニゾン",
+      "job": "白魔道士",
+      "effect": "回復力500相当バリア",
+      "reason": "白魔道士。回復力500相当バリア（15秒）。バリアは表示対象外。白魔道士カテゴリ・PartyListPriority=60で、同名1404（全クラス・Priority=0・CanStatusOff=true、PvP系）と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"ディヴァインベニゾン\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2709,
+      "name": "リタージー・オブ・ベル",
+      "job": "白魔道士",
+      "effect": "自身の被弾時回復トリガー",
+      "reason": "白魔道士自身の被弾時回復トリガー（5スタック・20秒、MaxStacks=5が公式と一致）。回復トリガーはカテゴリ外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"リタージー・オブ・ベル\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 3879,
+      "name": "グレアジャ実行可",
+      "job": "白魔道士",
+      "effect": "実行可フラグ",
+      "reason": "神速魔の追加効果（3スタック・30秒、MaxStacks=3が公式と一致）。実行可フラグで数値効果なし。CanStatusOff=falseで同名4326（CanStatusOff=true、後発PvP系とみられる）と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"グレアジャ実行可\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 3880,
+      "name": "メディガ",
+      "job": "白魔道士",
+      "effect": "メディガの継続回復分",
+      "reason": "白魔道士。メディガの継続回復分（15秒）。継続回復はカテゴリ外。白魔道士カテゴリの3880を採用し、同名3986（全クラス、近傍3987サイオンズ・メディガ等NPC用とみられる重複行）は登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"メディガ\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 3904,
+      "name": "ディヴァインカレス［回］",
+      "job": "白魔道士",
+      "effect": "ディヴァインカレスのバリア終了後に付く継続回復",
+      "reason": "ディヴァインカレスのバリア終了後に付く継続回復（15秒）。継続回復はカテゴリ外。バリア分3903（既存無視リスト）と連番で同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"ディヴァインカレス［回］\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 297,
+      "name": "鼓舞",
+      "job": "学者",
+      "effect": "鼓舞激励の策／士気高揚の策／意気軒昂の策等のバリア",
+      "reason": "学者。鼓舞激励の策／士気高揚の策／意気軒昂の策等のバリア。バリアは表示対象外。学者カテゴリ・PartyListPriority=30で、同名1331/3087（Priority=0・CanStatusOff=true、PvP系）と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート日本語名検索（Name=\"鼓舞\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 304,
+      "name": "エーテルフロー",
+      "job": "学者",
+      "effect": "エーテルフロー蓄積（リソース）",
+      "reason": "学者自身の永続スタック（最大3、MaxStacks=3・IsPermanent=trueが公式と一致）。リソース表示でカテゴリ外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート日本語名検索（Name=\"エーテルフロー\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 315,
+      "name": "光の囁き",
+      "job": "学者",
+      "effect": "エオスの光の囁きによる継続回復",
+      "reason": "エオスの光の囁きによる継続回復（21秒）。継続回復はカテゴリ外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート日本語名検索（Name=\"光の囁き\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1874,
+      "name": "光輝の囁き",
+      "job": "学者",
+      "effect": "セラフィム時の光輝の囁きによる継続回復",
+      "reason": "セラフィム時の光輝の囁きによる継続回復（21秒）。継続回復はカテゴリ外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート日本語名検索（Name=\"光輝の囁き\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 791,
+      "name": "転化",
+      "job": "学者",
+      "effect": "自身の回復魔法効果上昇",
+      "reason": "学者自身の回復魔法効果上昇（30秒）。回復量上昇はカテゴリ外。PartyListPriority=50で、説明に与ダメージ上昇を含む同名2069（Priority=0、PvP系）と判別（ParamModifier=30は旧効果量とみられる）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート日本語名検索（Name=\"転化\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 792,
+      "name": "応急戦術",
+      "job": "学者",
+      "effect": "次の鼓舞/激励付き回復魔法をバリアなし回復に置換",
+      "reason": "学者。次の鼓舞/激励付き回復魔法をバリアなし回復に置換（15秒）。数値バフではなくカテゴリ外。説明文が公式ガイドと一致し同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート日本語名検索（Name=\"応急戦術\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1220,
+      "name": "深謀遠慮の策",
+      "job": "学者",
+      "effect": "対象HP50%以下または時間経過で発動する遅延回復",
+      "reason": "対象HP50%以下または時間経過で発動する遅延回復（45秒）。回復トリガーはカテゴリ外。学者カテゴリ・PartyListPriority=60で同名2182（Priority=0）と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート日本語名検索（Name=\"深謀遠慮の策\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1222,
+      "name": "フェイユニオン",
+      "job": "学者",
+      "effect": "継続回復発生（チャネル）",
+      "reason": "学者側の継続回復発生（チャネル）ステータス。継続回復はカテゴリ外で、対象側は1223。説明文「継続回復効果を発生させている状態」で対象側と判別し同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート日本語名検索（Name=\"フェイユニオン\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1223,
+      "name": "フェイユニオン［被］",
+      "job": "学者",
+      "effect": "フェイユニオン対象側の継続回復ステータス",
+      "reason": "フェイユニオン対象側の継続回復ステータス。継続回復はカテゴリ外。説明文「継続回復効果を受けている状態」で1222と対になり同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート日本語名部分検索（Name~\"フェイ\"）で同名・派生行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1896,
+      "name": "秘策",
+      "job": "学者",
+      "effect": "次の回復確定クリティカル",
+      "reason": "学者。次の対象回復アクション1回がMP/エーテルフロー消費なし・確定クリティカル（15秒）。回復アクション限定の確定クリであり与ダメージのクリ率ではないためカテゴリ外。説明文（意気軒昂の策を含む）が現行公式と一致し、PvP説明の同名3094と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート日本語名検索（Name=\"秘策\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1917,
+      "name": "セラフィックヴェール",
+      "job": "学者",
+      "effect": "セラフィムの自動回復に付くバリア",
+      "reason": "セラフィムの自動回復に付くバリア（30秒）。バリアは表示対象外。PartyListPriority=30で同名2040/3097（Priority=0・CanStatusOff=true、PvP系）と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート日本語名検索（Name=\"セラフィックヴェール\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1918,
+      "name": "激励",
+      "job": "学者",
+      "effect": "鼓舞激励の策クリティカル時の追加バリア",
+      "reason": "鼓舞激励の策クリティカル時の追加バリア（30秒）。バリアは表示対象外。PartyListPriority=30で、説明が被ダメージ軽減の同名3088（PvP版激励は軽減10%）と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート日本語名検索（Name=\"激励\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2637,
+      "name": "野戦治療の陣",
+      "job": "学者",
+      "effect": "自身の地面設置側ステータス",
+      "reason": "学者自身の地面設置側ステータス（15秒）。味方の軽減分は野戦治療の陣：効果2638（既存entries）で計上するため二重計上防止も兼ねる。2638と連番で現行行とみて採用し、同名298/1944は旧行候補として未登録に残す",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート日本語名部分検索（Name~\"野戦治療\"）で同名・派生行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2710,
+      "name": "生命回生法",
+      "job": "学者",
+      "effect": "対象の受けるHP回復効果+10%・最大HP+10%",
+      "reason": "対象の受けるHP回復効果+10%・最大HP+10%（10秒、ParamModifier=10が公式と一致）。最大HP/回復量上昇はカテゴリ外で軽減ではない。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート日本語名検索（Name=\"生命回生法\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 3882,
+      "name": "埋伏の毒実行可",
+      "job": "学者",
+      "effect": "実行可フラグ",
+      "reason": "連環計の追加効果（30秒）。実行可フラグで数値効果なし。連環計本体1221（敵クリ率、既存entries）とは別ステータス。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート日本語名検索（Name=\"埋伏の毒実行可\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 3884,
+      "name": "セラフィズム",
+      "job": "学者",
+      "effect": "自身のセラフィズム状態",
+      "reason": "学者自身のセラフィズム状態（20秒、アクション変化と継続回復発生）。回復量・軽減等の数値バフではなくカテゴリ外で、味方への継続回復分は3885。PartyListPriority=50で説明がPvP版の同名4327と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート日本語名検索（Name=\"セラフィズム\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 3885,
+      "name": "セラフィズム：効果",
+      "job": "学者",
+      "effect": "セラフィズムで味方に付く継続回復",
+      "reason": "セラフィズムで味方に付く継続回復（20秒）。継続回復はカテゴリ外。3884と連番で同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/scholar/ / XIVAPI v2 Statusシート行3885を直接取得し説明文・ClassJobCategory・PartyListPriorityを確認"
+    },
+    {
+      "statusId": 815,
+      "name": "ベネフィラ効果アップ",
+      "job": "占星術師",
+      "effect": "ベネフィクの追加効果で次のベネフィラが確定クリティカル",
+      "reason": "占星術師。ベネフィクの追加効果で次のベネフィラが確定クリティカル（15秒）。回復魔法限定の確定クリであり与ダメージのクリ率ではないためカテゴリ外。説明文が公式ガイドと一致し同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名部分検索（Name~\"ベネフィラ\"）で同名・派生行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 835,
+      "name": "アスペクト・ベネフィク",
+      "job": "占星術師",
+      "effect": "対象の継続回復",
+      "reason": "対象の継続回復（15秒）。継続回復はカテゴリ外。占星術師カテゴリ・PartyListPriority=5で、PvP版［日］3099/［夜］3100と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名検索（Name=\"アスペクト・ベネフィク\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 836,
+      "name": "アスペクト・ヘリオス",
+      "job": "占星術師",
+      "effect": "アスペクト・ヘリオスの継続回復分",
+      "reason": "アスペクト・ヘリオスの継続回復分（15秒）。継続回復はカテゴリ外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名検索（Name=\"アスペクト・ヘリオス\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 841,
+      "name": "ライトスピード",
+      "job": "占星術師",
+      "effect": "魔法詠唱時間2.5秒短縮",
+      "reason": "占星術師。魔法詠唱時間2.5秒短縮（15秒）。速度系はカテゴリ外。説明文が現行公式と一致し、消費MP半減を含む同名1403（旧/PvP系）と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名検索（Name=\"ライトスピード\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 845,
+      "name": "シナストリー",
+      "job": "占星術師",
+      "effect": "対象への単体回復魔法連動回復",
+      "reason": "対象への単体回復魔法連動回復（20秒）。回復連動はカテゴリ外。PartyListPriority=100・IsPermanent=falseで同名1336（永続・Priority=50、旧/PvP系）と判別（ParamModifier=50は旧効果量とみられる）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名検索（Name=\"シナストリー\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 848,
+      "name": "運命の輪",
+      "job": "占星術師",
+      "effect": "自身のチャネル側ステータス",
+      "reason": "占星術師自身のチャネル（生成）側ステータス（18秒）。味方の軽減分は運命の輪：効果849/1206（既存entries）、継続回復分は956で別途扱うため二重計上防止も兼ねる。説明文「継続回復効果を付与する運命の輪を生成」が現行公式と一致し、同名847/2283は未登録に残す",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名部分検索（Name~\"運命の輪\"）で同名・派生行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 956,
+      "name": "運命の輪［回］",
+      "job": "占星術師",
+      "effect": "運命の輪範囲内で味方に繰り返し付与される継続回復",
+      "reason": "運命の輪範囲内で味方に繰り返し付与される継続回復（15秒）。継続回復はカテゴリ外。実ステータス名は「運命の輪」で、占星術師カテゴリ・PartyListPriority=5・説明文「連続してHPが回復」で生成側847/848と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名部分検索（Name~\"運命の輪\"）で同名・派生行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1224,
+      "name": "星の支配者",
+      "job": "占星術師",
+      "effect": "アーサリースター設置中の占星術師側ステータス",
+      "reason": "アーサリースター設置中の占星術師側ステータス（10秒）。再使用トリガーで数値効果なし。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名検索（Name=\"星の支配者\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1248,
+      "name": "巨星の支配者",
+      "job": "占星術師",
+      "effect": "アーサリースター強化後の占星術師側ステータス",
+      "reason": "アーサリースター強化後の占星術師側ステータス（10秒）。再使用トリガーで数値効果なし。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名検索（Name=\"巨星の支配者\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1879,
+      "name": "星天対抗",
+      "job": "占星術師",
+      "effect": "星天対抗の継続回復",
+      "reason": "星天対抗の継続回復（15秒）。継続回復はカテゴリ外。PartyListPriority=5で、旧セクト制の星天対抗［夜］1880（バリア）とは別行",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名検索（Name=\"星天対抗\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1889,
+      "name": "星天交差",
+      "job": "占星術師",
+      "effect": "対象へのバリア",
+      "reason": "対象へのバリア（30秒）。バリアは表示対象外。占星術師カテゴリ・PartyListPriority=30で、同名4040（全クラス、NPC用とみられる重複行）と旧星天交差［日］1888を登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名検索（Name=\"星天交差\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1890,
+      "name": "ホロスコープ",
+      "job": "占星術師",
+      "effect": "味方に付くホロスコープ回復待機ステータス",
+      "reason": "味方に付くホロスコープ回復待機ステータス（10秒）。遅延回復トリガーはカテゴリ外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名検索（Name=\"ホロスコープ\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1891,
+      "name": "ホロスコープ・ヘリオス",
+      "job": "占星術師",
+      "effect": "ヘリオス系回復で強化されたホロスコープ待機ステータス",
+      "reason": "ヘリオス系回復で強化されたホロスコープ待機ステータス（30秒）。遅延回復トリガーはカテゴリ外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名検索（Name=\"ホロスコープ・ヘリオス\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1892,
+      "name": "ニュートラルセクト（自身分）",
+      "job": "占星術師",
+      "effect": "自身の回復魔法回復量+20%",
+      "reason": "占星術師自身の回復魔法回復量+20%（20秒）。回復量上昇はカテゴリ外で、対象へのバリア分は1921。PartyListPriority=0・説明文でバリア側1921（Priority=30）と判別し、速度短縮説明の同名2044（PvP系）を登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名検索（Name=\"ニュートラルセクト\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1921,
+      "name": "ニュートラルセクト［バリア］",
+      "job": "占星術師",
+      "effect": "バリア",
+      "reason": "ニュートラルセクト中にアスペクト・ベネフィク／コンジャンクション・ヘリオスで対象に付くバリア（30秒）。バリアは表示対象外。実ステータス名は「ニュートラルセクト」でPartyListPriority=30・バリア型説明文により自身分1892と判別。同名3988（全クラス、NPC用とみられる重複行）は登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名検索（Name=\"ニュートラルセクト\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2718,
+      "name": "マクロコスモス",
+      "job": "占星術師",
+      "effect": "味方に付く被ダメージ蓄積・遅延回復ステータス",
+      "reason": "味方に付く被ダメージ蓄積・遅延回復ステータス（15秒）。回復トリガーはカテゴリ外で軽減ではない。説明文が現行公式と一致し、同名3104（PvP系）・3989（全クラスNPC用とみられる重複行）と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名検索（Name=\"マクロコスモス\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 3893,
+      "name": "オラクル実行可",
+      "job": "占星術師",
+      "effect": "実行可フラグ",
+      "reason": "ディヴィネーションの追加効果（30秒）。実行可フラグで数値効果なし。ディヴィネーション本体1878（与ダメージ、既存entries）とは別ステータス。CanStatusOff=falseで同名4332（PvP系とみられる）と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名検索（Name=\"オラクル実行可\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 3894,
+      "name": "コンジャンクション・ヘリオス",
+      "job": "占星術師",
+      "effect": "コンジャンクション・ヘリオスの継続回復分",
+      "reason": "コンジャンクション・ヘリオスの継続回復分（15秒）。継続回復はカテゴリ外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名検索（Name=\"コンジャンクション・ヘリオス\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 3895,
+      "name": "サンサイン実行可",
+      "job": "占星術師",
+      "effect": "実行可フラグ",
+      "reason": "ニュートラルセクトの追加効果（30秒）。実行可フラグで数値効果なし。サンサイン本体3896（軽減、既存entries）と連番で同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/astrologian/ / XIVAPI v2 Statusシート日本語名検索（Name=\"サンサイン実行可\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2606,
+      "name": "エウクラシア",
+      "job": "賢者",
+      "effect": "自身の永続アクション変化状態",
+      "reason": "賢者自身の永続アクション変化状態。数値効果なし。賢者カテゴリ・IsPermanent=trueで、同名2867/3107（CanStatusOff=true、PvP系）と3956（全クラスNPC用とみられる重複行）を登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"エウクラシア\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2607,
+      "name": "エウクラシア・ディアグノシス",
+      "job": "賢者",
+      "effect": "対象へのバリア",
+      "reason": "対象へのバリア（30秒）。バリアは表示対象外。賢者カテゴリ・PartyListPriority=30で同名2865/3109（Priority=0・CanStatusOff=true、PvP系）と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/ / XIVAPI v2 Statusシート日本語名部分検索（Name~\"エウクラシア・\"）で同名・派生行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2608,
+      "name": "エウクラシア・ディアグノシス［強］",
+      "job": "賢者",
+      "effect": "エウクラシア・ディアグノシスクリティカル時の追加バリア",
+      "reason": "エウクラシア・ディアグノシスクリティカル時の追加バリア（30秒）。バリアは表示対象外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/ / XIVAPI v2 Statusシート日本語名部分検索（Name~\"エウクラシア・\"）で同名・派生行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2609,
+      "name": "エウクラシア・プログノシス",
+      "job": "賢者",
+      "effect": "エウクラシア・プログノシス／IIのバリア",
+      "reason": "エウクラシア・プログノシス／IIのバリア（30秒）。バリアは表示対象外。賢者カテゴリ・PartyListPriority=30で同名2866（PvP系）と判別。II専用の同名行はなく、バリアステータスは2609共有とみられる",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/ / XIVAPI v2 Statusシート日本語名部分検索（Name~\"エウクラシア・\"）で同名・派生行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2610,
+      "name": "ソーテリア",
+      "job": "賢者",
+      "effect": "自身のカルディア回復量上昇",
+      "reason": "賢者自身のカルディア回復量上昇（4スタック・15秒、MaxStacks=4が公式と一致）。回復量上昇はカテゴリ外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"ソーテリア\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2611,
+      "name": "ゾーエ",
+      "job": "賢者",
+      "effect": "次の回復魔法1回の回復量1.5倍",
+      "reason": "賢者。次の回復魔法1回の回復量1.5倍（30秒）。回復量上昇はカテゴリ外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"ゾーエ\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2612,
+      "name": "ハイマ",
+      "job": "賢者",
+      "effect": "対象へのバリア",
+      "reason": "対象へのバリア（15秒）。バリアは表示対象外で、再付与トリガーはハイマの印2642。賢者カテゴリの2612を採用し、同名2869/3110（PvP系とみられる後発重複行）を登録しない",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"ハイマ\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2613,
+      "name": "パンハイマ",
+      "job": "賢者",
+      "effect": "味方へのバリア",
+      "reason": "味方へのバリア（15秒）。バリアは表示対象外で、再付与トリガーはパンハイマの印2643。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"パンハイマ\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2617,
+      "name": "ピュシス",
+      "job": "賢者",
+      "effect": "ピュシスの継続回復",
+      "reason": "ピュシスの継続回復（15秒）。継続回復はカテゴリ外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"ピュシス\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2620,
+      "name": "ピュシスII",
+      "job": "賢者",
+      "effect": "ピュシスIIの継続回復分",
+      "reason": "ピュシスIIの継続回復分（15秒）。継続回復はカテゴリ外で、回復効果上昇分は2621。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"ピュシスII\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2621,
+      "name": "ピュシスII［被］",
+      "job": "賢者",
+      "effect": "ピュシスIIの受けるHP回復効果+10%分",
+      "reason": "ピュシスIIの受けるHP回復効果+10%分（15秒）。回復量上昇はカテゴリ外。2620と連番で同名行はこの1件のみ（ParamModifier=20は旧効果量とみられる）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/ / XIVAPI v2 Statusシート日本語名部分検索（Name~\"ピュシス\"）で同名・派生行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2622,
+      "name": "クラーシス",
+      "job": "賢者",
+      "effect": "対象の受けるHP回復効果+20%",
+      "reason": "対象の受けるHP回復効果+20%（10秒、ParamModifier=20が公式と一致）。回復量上昇はカテゴリ外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"クラーシス\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2642,
+      "name": "ハイマの印",
+      "job": "賢者",
+      "effect": "ハイマ再付与トリガー",
+      "reason": "ハイマ再付与トリガー（5スタック・15秒、MaxStacks=5が公式と一致）。バリア連動はカテゴリ外。同名2869系PvP行2870/3111（3111はMaxStacks=3でPvP仕様）と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"ハイマの印\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2643,
+      "name": "パンハイマの印",
+      "job": "賢者",
+      "effect": "パンハイマ再付与トリガー",
+      "reason": "パンハイマ再付与トリガー（5スタック・15秒、MaxStacks=5が公式と一致）。バリア連動はカテゴリ外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"パンハイマの印\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 3898,
+      "name": "フィロソフィア",
+      "job": "賢者",
+      "effect": "自身の回復魔法回復量+20%",
+      "reason": "賢者自身の回復魔法回復量+20%（20秒）。回復量上昇はカテゴリ外で、味方への連動回復はエウダイモニア3899。同名行はこの1件のみ（ParamModifier=30は旧効果量とみられる）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"フィロソフィア\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 3899,
+      "name": "エウダイモニア",
+      "job": "賢者",
+      "effect": "フィロソフィアで味方に付く、賢者の魔法命中連動回復",
+      "reason": "フィロソフィアで味方に付く、賢者の魔法命中連動回復（20秒）。回復トリガーはカテゴリ外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/sage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"エウダイモニア\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 160,
+      "name": "堅実魔",
+      "job": "ヒーラー",
+      "effect": "ノックバック・引き寄せ無効",
+      "reason": "ヒーラーロールアクション。詠唱妨害・ノックバック/引き寄せ無効化（6秒）。ダメージ無効（無敵）ではなくカテゴリ外。魔法職カテゴリで同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"堅実魔\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 167,
+      "name": "迅速魔",
+      "job": "ヒーラー",
+      "effect": "速度・詠唱短縮",
+      "reason": "ヒーラーロールアクション。次の魔法1回を無詠唱化（10秒）。速度/実行系はカテゴリ外。魔法職カテゴリ・CanStatusOff=falseで、同名1325/1987（CanStatusOff=true、PvP系）と判別",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"迅速魔\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 1204,
+      "name": "ルーシッドドリーム",
+      "job": "ヒーラー",
+      "effect": "MP継続回復",
+      "reason": "ヒーラーロールアクション。自身MP継続回復（21秒）。MP回復はカテゴリ外。同名行はこの1件のみ（ParamModifier=60は旧効果量とみられる）",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名検索（Name=\"ルーシッドドリーム\"）で同名行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 43,
+      "name": "衰弱",
+      "job": "共通",
+      "effect": "メインステータス-25%（衰弱）",
+      "reason": "蘇生後の弱体（STR/DEX/INT/MND-25%、説明文と一致）。与ダメージ%バフの合算対象ではなく、仕様で蘇生弱体は無視候補。衰弱［強］44と対で同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名部分検索（Name~\"衰弱\"）で同名・派生行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 44,
+      "name": "衰弱［強］",
+      "job": "共通",
+      "effect": "メインステータス-50%（衰弱）",
+      "reason": "衰弱中に再度蘇生された場合の弱体（STR/DEX/INT/MND-50%、説明文と一致）。43と同じくカテゴリ外。同名行はこの1件のみ",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名部分検索（Name~\"衰弱\"）で同名・派生行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 148,
+      "name": "蘇生",
+      "job": "共通",
+      "effect": "蘇生受諾待ち",
+      "reason": "他者から蘇生を受け、受諾待ちの状態（ParamModifier=180、PartyListPriority=100）。数値バフではなくカテゴリ外。説明文「他者から蘇生を受けた状態」で同名1140（InflictedByActor=true）と判別し、1140は未登録に残す",
+      "source": "https://jp.finalfantasyxiv.com/jobguide/whitemage/ / XIVAPI v2 Statusシート日本語名部分検索（Name~\"蘇生\"）で同名・派生行を説明文・ClassJobCategory・PartyListPriority・CanStatusOffで判別"
+    },
+    {
+      "statusId": 2513,
+      "name": "零の型",
+      "job": "モンク",
+      "effect": "型対応の態勢",
+      "reason": "モンク。型対応の態勢であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2513のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/monk/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"零の型\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 793,
+      "name": "闘気",
+      "job": "モンク",
+      "effect": "チャクラ蓄積",
+      "reason": "モンク。チャクラ蓄積（ゲージ系）であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は793のみ（IsPermanent=true）。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/monk/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"闘気\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 110,
+      "name": "踏鳴",
+      "job": "モンク",
+      "effect": "型対応の態勢",
+      "reason": "モンク。型対応の態勢であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は110のみ、MaxStacks=3が公式ガイドの3スタックと一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/monk/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"踏鳴\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3841,
+      "name": "金剛周天実行可",
+      "job": "モンク",
+      "effect": "実行可フラグ",
+      "reason": "モンク。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3841のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/monk/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"金剛周天実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3843,
+      "name": "乾坤闘気弾実行可",
+      "job": "モンク",
+      "effect": "実行可フラグ",
+      "reason": "モンク。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名4301はCanStatusOff=trueのPvP系とみられ除外、3843は金剛周天3841・絶空拳3842と並ぶPvE群。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/monk/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"乾坤闘気弾実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3842,
+      "name": "絶空拳実行可",
+      "job": "モンク",
+      "effect": "実行可フラグ",
+      "reason": "モンク。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3842のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/monk/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"絶空拳実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2514,
+      "name": "六合星導脚",
+      "job": "モンク",
+      "effect": "移動速度上昇",
+      "reason": "モンク。移動速度上昇であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名3168はCanStatusOff=trueのPvP系とみられ除外、2514は零の型2513と並ぶPvE群で説明文も移動速度上昇。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/monk/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"六合星導脚\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1243,
+      "name": "ミラージュダイブ実行可",
+      "job": "竜騎士",
+      "effect": "実行可フラグ",
+      "reason": "竜騎士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は1243のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dragoon/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ミラージュダイブ実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1870,
+      "name": "ピアシングタロン効果アップ",
+      "job": "竜騎士",
+      "effect": "特定アクション威力のみ",
+      "reason": "竜騎士。特定アクション威力のみであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は1870のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dragoon/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ピアシングタロン効果アップ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3845,
+      "name": "ドラゴンライズ実行可",
+      "job": "竜騎士",
+      "effect": "実行可フラグ",
+      "reason": "竜騎士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3845のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dragoon/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ドラゴンライズ実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1863,
+      "name": "竜眼",
+      "job": "竜騎士",
+      "effect": "実行可フラグ",
+      "reason": "竜騎士。実行可フラグ（竜眼雷電・竜眼蒼穹）であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は1863のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dragoon/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"竜眼\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3846,
+      "name": "スタークロッサー実行可",
+      "job": "竜騎士",
+      "effect": "実行可フラグ",
+      "reason": "竜騎士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名4302はCanStatusOff=trueのPvP系とみられ除外、3846はドラゴンライズ3845と並ぶPvE群。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dragoon/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"スタークロッサー実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 736,
+      "name": "蒼の竜血",
+      "job": "竜騎士",
+      "effect": "特定アクション威力のみ",
+      "reason": "竜騎士。特定アクション威力のみ（低レベル帯）であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名3265はIsPermanent=trueのゲージ/PvP系とみられ除外、736は説明文がジャンプ等の威力上昇で公式ガイドの低レベル帯仕様と一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dragoon/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"蒼の竜血\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3850,
+      "name": "秘技実行可",
+      "job": "忍者",
+      "effect": "実行可フラグ",
+      "reason": "忍者。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3850のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/ninja/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"秘技実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3851,
+      "name": "天理人道実行可",
+      "job": "忍者",
+      "effect": "実行可フラグ",
+      "reason": "忍者。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3851のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/ninja/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"天理人道実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2689,
+      "name": "命水",
+      "job": "忍者",
+      "effect": "特定アクション威力のみ",
+      "reason": "忍者。特定アクション威力のみであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名3189は説明文が継続回復のPvP系のため除外、2689は説明文が是生滅法・六道輪廻の威力上昇で公式ガイドと一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/ninja/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"命水\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3848,
+      "name": "忍隠",
+      "job": "忍者",
+      "effect": "かくれる条件の代替フラグ",
+      "reason": "忍者。かくれる条件の代替フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3848のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/ninja/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"忍隠\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2723,
+      "name": "残影鎌鼬実行可",
+      "job": "忍者",
+      "effect": "実行可フラグ",
+      "reason": "忍者。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2723のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/ninja/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"残影鎌鼬実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2690,
+      "name": "月影雷獣実行可",
+      "job": "忍者",
+      "effect": "実行可フラグ",
+      "reason": "忍者。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2690のみ、MaxStacks=3。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/ninja/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"月影雷獣実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 501,
+      "name": "土遁の術",
+      "job": "忍者",
+      "effect": "地面設置",
+      "reason": "忍者。地面設置（自身側）であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名3187・4304はPvP系（4304は軽減説明）とみられ除外、501はPartyListPriority=10で説明文がダメージエリア発生の自身側ステータス。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/ninja/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"土遁の術\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1236,
+      "name": "燕飛効果アップ",
+      "job": "侍",
+      "effect": "特定アクション威力のみ",
+      "reason": "侍。特定アクション威力のみであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は1236のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/samurai/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"燕飛効果アップ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1231,
+      "name": "黙想",
+      "job": "侍",
+      "effect": "剣気蓄積",
+      "reason": "侍。剣気蓄積（ゲージ系）であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は1231のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/samurai/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"黙想\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1865,
+      "name": "剣圧",
+      "job": "侍",
+      "effect": "実行可条件の蓄積",
+      "reason": "侍。実行可条件の蓄積であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名2176はMaxStacks=5でPvP/旧仕様とみられ除外、1865はMaxStacks=3が現行と一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/samurai/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"剣圧\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2959,
+      "name": "奥義波切実行可",
+      "job": "侍",
+      "effect": "実行可フラグ",
+      "reason": "侍。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2959のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/samurai/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"奥義波切実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3855,
+      "name": "残心実行可",
+      "job": "侍",
+      "effect": "実行可フラグ",
+      "reason": "侍。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名1318はCanStatusOff=trueのPvP系とみられ除外、3855は燕返し3852と並ぶPvE群。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/samurai/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"残心実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3852,
+      "name": "燕返し実行可",
+      "job": "侍",
+      "effect": "実行可フラグ",
+      "reason": "侍。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名4216〜4218はPvP系の並びとみられ除外、3852は残心3855と並ぶPvE群。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/samurai/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"燕返し実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2845,
+      "name": "ハルパー効果アップ",
+      "job": "リーパー",
+      "effect": "特定アクションの詠唱無効化・リキャスト短縮",
+      "reason": "リーパー。特定アクションの詠唱無効化・リキャスト短縮であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名2859は説明文が短くCanStatusOff=trueのPvP系とみられ除外、2845は説明文が公式ガイド（詠唱無し＋リキャスト短縮）と一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ハルパー効果アップ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2595,
+      "name": "リターン実行可",
+      "job": "リーパー",
+      "effect": "実行可フラグ",
+      "reason": "リーパー。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名2860はPvP系の並び（2854〜2860）とみられ除外、2595はリーパーPvE群（2586〜2600）。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"リターン実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2587,
+      "name": "妖異の鎌",
+      "job": "リーパー",
+      "effect": "実行可フラグ",
+      "reason": "リーパー。実行可フラグ（ジビトゥ等）であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名2854は説明文がギロティンのみのPvP系とみられ除外、2587はMaxStacks=2で説明文が公式ガイドと一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"妖異の鎌\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3858,
+      "name": "処刑人",
+      "job": "リーパー",
+      "effect": "実行可フラグ",
+      "reason": "リーパー。実行可フラグ（エクス系）であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3858のみ、MaxStacks=2。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"処刑人\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2588,
+      "name": "ジビトゥ効果アップ",
+      "job": "リーパー",
+      "effect": "特定アクション威力のみ",
+      "reason": "リーパー。特定アクション威力のみであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名2855はCanStatusOff=true・PartyListPriority=0のPvP系とみられ除外、2588はPartyListPriority=50。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ジビトゥ効果アップ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2589,
+      "name": "ギャロウズ効果アップ",
+      "job": "リーパー",
+      "effect": "特定アクション威力のみ",
+      "reason": "リーパー。特定アクション威力のみであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2589のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ギャロウズ効果アップ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2592,
+      "name": "死の供物",
+      "job": "リーパー",
+      "effect": "蓄積スタック",
+      "reason": "リーパー。蓄積スタック（ゲージ系）であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名3204はIsPermanent=trueのPvP系とみられ除外、2592はMaxStacks=8で説明文が実行可条件と一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"死の供物\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2972,
+      "name": "死の供儀",
+      "job": "リーパー",
+      "effect": "供物取得条件フラグ",
+      "reason": "リーパー。供物取得条件フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2972のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"死の供儀\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2590,
+      "name": "ヴォイドリーパー効果アップ",
+      "job": "リーパー",
+      "effect": "特定アクション威力のみ",
+      "reason": "リーパー。特定アクション威力のみであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名2857はPvP系とみられ除外、2590はPartyListPriority=50。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ヴォイドリーパー効果アップ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2591,
+      "name": "クロスリーパー効果アップ",
+      "job": "リーパー",
+      "effect": "特定アクション威力のみ",
+      "reason": "リーパー。特定アクション威力のみであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2591のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"クロスリーパー効果アップ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3857,
+      "name": "サクリフィキウム実行可",
+      "job": "リーパー",
+      "effect": "実行可フラグ",
+      "reason": "リーパー。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3857のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"サクリフィキウム実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2594,
+      "name": "ソウルソウ",
+      "job": "リーパー",
+      "effect": "実行可フラグ",
+      "reason": "リーパー。実行可フラグ（ハーベストムーン）であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名2750はCanStatusOff=trueのPvP系とみられ除外、2594はIsPermanent=trueで永続保持の公式仕様と一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ソウルソウ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3905,
+      "name": "レムールシュラウド実行可",
+      "job": "リーパー",
+      "effect": "実行可フラグ",
+      "reason": "リーパー。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3905のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"レムールシュラウド実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3859,
+      "name": "ペルフェクティオ待機",
+      "job": "リーパー",
+      "effect": "実行可への変化待機フラグ",
+      "reason": "リーパー。実行可への変化待機フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3859のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ペルフェクティオ待機\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3860,
+      "name": "ペルフェクティオ実行可",
+      "job": "リーパー",
+      "effect": "実行可フラグ",
+      "reason": "リーパー。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名4309はCanStatusOff=trueのPvP系とみられ除外、3860は待機3859と並ぶPvE群。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/reaper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ペルフェクティオ実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3671,
+      "name": "祖霊降ろし実行可",
+      "job": "ヴァイパー",
+      "effect": "実行可フラグ",
+      "reason": "ヴァイパー。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3671のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/viper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"祖霊降ろし実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3670,
+      "name": "祖霊降ろし",
+      "job": "ヴァイパー",
+      "effect": "祖霊降ろし状態",
+      "reason": "ヴァイパー。祖霊降ろし状態（ゲージ系）であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名4094はPartyListPriority=0のPvP系とみられ除外、3670はPartyListPriority=50。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/viper/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"祖霊降ろし\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3861,
+      "name": "ホークアイ",
+      "job": "吟遊詩人",
+      "effect": "実行可フラグ",
+      "reason": "吟遊詩人。実行可フラグ（リフルジェントアロー・シャドウバイト）であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名123は説明文がDEX上昇・必中の旧仕様のため除外、3861は説明文が現行の実行可と一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/bard/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ホークアイ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 866,
+      "name": "時神のピーアン",
+      "job": "吟遊詩人",
+      "effect": "状態異常無効",
+      "reason": "吟遊詩人。状態異常無効であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名3143は説明文が浄化解除可能異常の無効化でPvP系とみられ除外、866は説明文が次の1回の状態異常を防ぐ現行仕様と一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/bard/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"時神のピーアン\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 128,
+      "name": "乱れ撃ち",
+      "job": "吟遊詩人",
+      "effect": "特定アクションの回数・威力のみ",
+      "reason": "吟遊詩人。特定アクションの回数・威力のみであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名1407は説明文が旧仕様とみられ除外、128は説明文がリフルジェントアロー3回分等の現行仕様と一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/bard/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"乱れ撃ち\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3862,
+      "name": "レゾナンスアロー実行可",
+      "job": "吟遊詩人",
+      "effect": "実行可フラグ",
+      "reason": "吟遊詩人。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3862のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/bard/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"レゾナンスアロー実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2692,
+      "name": "ブラストアロー実行可",
+      "job": "吟遊詩人",
+      "effect": "実行可フラグ",
+      "reason": "吟遊詩人。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名3142はCanStatusOff=trueのPvP系とみられ除外、2692はPvE群。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/bard/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ブラストアロー実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3863,
+      "name": "光神のアンコール実行可",
+      "job": "吟遊詩人",
+      "effect": "実行可フラグ",
+      "reason": "吟遊詩人。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3863のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/bard/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"光神のアンコール実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1202,
+      "name": "地神のミンネ",
+      "job": "吟遊詩人",
+      "effect": "受ける回復量上昇",
+      "reason": "吟遊詩人。受ける回復量上昇であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は1202のみ（ParamModifier=10は旧効果量とみられるが単一行）。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/bard/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"地神のミンネ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2688,
+      "name": "オーバーヒート",
+      "job": "機工士",
+      "effect": "特定アクション威力・実行可",
+      "reason": "機工士。特定アクション威力・実行可（速度系を含む自己状態）であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名3149は説明文に移動速度上昇を含むPvP系とみられ除外、2688はMaxStacks=5で説明文が公式ガイドと一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/machinist/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"オーバーヒート\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3864,
+      "name": "ハイパーチャージ実行可",
+      "job": "機工士",
+      "effect": "実行可フラグ",
+      "reason": "機工士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3864のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/machinist/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ハイパーチャージ実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3866,
+      "name": "フルメタルバースト実行可",
+      "job": "機工士",
+      "effect": "実行可フラグ",
+      "reason": "機工士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3866のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/machinist/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"フルメタルバースト実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3865,
+      "name": "エクスカベーター実行可",
+      "job": "機工士",
+      "effect": "実行可フラグ",
+      "reason": "機工士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3865のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/machinist/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"エクスカベーター実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1205,
+      "name": "フレイムスロアー",
+      "job": "機工士",
+      "effect": "チャネル状態",
+      "reason": "機工士。チャネル状態（継続ダメージ発生中）であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名1455は説明文同一だがPvP系の並びとみられ除外、1205は地神のミンネ1202・三連魔1211と並ぶPvE群。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/machinist/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"フレイムスロアー\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1946,
+      "name": "ワイルドファイア",
+      "job": "機工士",
+      "effect": "敵へ付与済みであることの自身側マーカー",
+      "reason": "機工士。敵へ付与済みであることの自身側マーカーであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 敵側デバフ861（StatusCategory=2）はパーティリスト表示対象外のため登録せず、自身側1946（PartyListPriority=50）を登録。同名2018はPvP系とみられ除外。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/machinist/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ワイルドファイア\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2693,
+      "name": "対称投擲",
+      "job": "踊り子",
+      "effect": "実行可フラグ",
+      "reason": "踊り子。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2693のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"対称投擲\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2694,
+      "name": "非対称投擲",
+      "job": "踊り子",
+      "effect": "実行可フラグ",
+      "reason": "踊り子。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2694のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"非対称投擲\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3017,
+      "name": "対称投擲：フラリッシュ",
+      "job": "踊り子",
+      "effect": "実行可フラグ",
+      "reason": "踊り子。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3017のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"対称投擲：フラリッシュ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3018,
+      "name": "非対称投擲：フラリッシュ",
+      "job": "踊り子",
+      "effect": "実行可フラグ",
+      "reason": "踊り子。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3018のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"非対称投擲：フラリッシュ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1818,
+      "name": "スタンダードステップ",
+      "job": "踊り子",
+      "effect": "ダンスモード",
+      "reason": "踊り子。ダンスモードであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名2023は説明文に疾走・軍用ポーションを含むPvP系のため除外、1818は説明文が公式ガイドと一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"スタンダードステップ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1819,
+      "name": "テクニカルステップ",
+      "job": "踊り子",
+      "effect": "ダンスモード",
+      "reason": "踊り子。ダンスモードであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名2049は説明文に疾走・軍用ポーションを含むPvP系のため除外、1819は説明文が公式ガイドと一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"テクニカルステップ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1847,
+      "name": "エスプリ",
+      "job": "踊り子",
+      "effect": "エスプリゲージ上昇条件",
+      "reason": "踊り子。エスプリゲージ上昇条件であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 説明文がクローズドポジション［被］指定メンバー言及の付与分。同名2025・2051はPvP系の並びとみられ除外。1848と付与経路が異なるため両方登録。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"エスプリ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1848,
+      "name": "エスプリ",
+      "job": "踊り子",
+      "effect": "エスプリゲージ上昇条件",
+      "reason": "踊り子。エスプリゲージ上昇条件であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 説明文がパーティメンバー一般言及の付与分。同名2025・2051はPvP系とみられ除外。1847と付与経路が異なるため両方登録。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"エスプリ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1820,
+      "name": "扇の舞い【急】実行可",
+      "job": "踊り子",
+      "effect": "実行可フラグ",
+      "reason": "踊り子。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名2021はCanStatusOff=trueのPvP系とみられ除外、1820は踊り子PvE群（1818〜1827）。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"扇の舞い【急】実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2699,
+      "name": "扇の舞い【終】実行可",
+      "job": "踊り子",
+      "effect": "実行可フラグ",
+      "reason": "踊り子。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2699のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"扇の舞い【終】実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3868,
+      "name": "フィニシングムーブ実行可",
+      "job": "踊り子",
+      "effect": "実行可フラグ",
+      "reason": "踊り子。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3868のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"フィニシングムーブ実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2698,
+      "name": "ティラナ実行可",
+      "job": "踊り子",
+      "effect": "実行可フラグ",
+      "reason": "踊り子。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2698のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ティラナ実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3869,
+      "name": "暁の舞い実行可",
+      "job": "踊り子",
+      "effect": "実行可フラグ",
+      "reason": "踊り子。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3869のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"暁の舞い実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2700,
+      "name": "流星の舞い実行可",
+      "job": "踊り子",
+      "effect": "実行可フラグ",
+      "reason": "踊り子。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2700のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"流星の舞い実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3867,
+      "name": "ラストダンス実行可",
+      "job": "踊り子",
+      "effect": "実行可フラグ",
+      "reason": "踊り子。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3867のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ラストダンス実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2696,
+      "name": "踊りの熱情",
+      "job": "踊り子",
+      "effect": "インプロビゼーション・フィニッシュ効果量の蓄積",
+      "reason": "踊り子。インプロビゼーション・フィニッシュ効果量の蓄積であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2696のみ、MaxStacks=4。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"踊りの熱情\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1827,
+      "name": "インプロビゼーション",
+      "job": "踊り子",
+      "effect": "ダンス継続状態",
+      "reason": "踊り子。ダンス継続状態であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は1827のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"インプロビゼーション\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2695,
+      "name": "インプロビゼーション：効果",
+      "job": "踊り子",
+      "effect": "継続回復",
+      "reason": "踊り子。継続回復であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名1828は説明文が受ける回復量上昇・IsPermanent=trueの旧仕様のため除外、2695は説明文が継続回復で現行仕様と一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"インプロビゼーション：効果\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2697,
+      "name": "インプロビゼーション・フィニッシュ",
+      "job": "踊り子",
+      "effect": "バリア",
+      "reason": "踊り子。バリアであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2697のみ、説明文が一定量ダメージ軽減（バリア）。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/dancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"インプロビゼーション・フィニッシュ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 165,
+      "name": "ファイガ効果アップ",
+      "job": "黒魔道士",
+      "effect": "特定魔法の詠唱・消費MP無効化",
+      "reason": "黒魔道士。特定魔法の詠唱・消費MP無効化であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は165のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/blackmage/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ファイガ効果アップ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3870,
+      "name": "サンダー系魔法実行可",
+      "job": "黒魔道士",
+      "effect": "実行可フラグ",
+      "reason": "黒魔道士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3870のみ。旧名サンダー系魔法効果アップ164は現行ガイドの名称と異なるため登録しない。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/blackmage/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"サンダー系魔法実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1211,
+      "name": "三連魔",
+      "job": "黒魔道士",
+      "effect": "キャスト無効化",
+      "reason": "黒魔道士。キャスト無効化であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名2028はCanStatusOff=true・MaxStacks=0のPvP系とみられ除外、1211はMaxStacks=3が公式ガイドと一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/blackmage/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"三連魔\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 867,
+      "name": "激成魔",
+      "job": "黒魔道士",
+      "effect": "プロック確定フラグ",
+      "reason": "黒魔道士。プロック確定フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は867のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/blackmage/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"激成魔\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2701,
+      "name": "ルインジャ実行可",
+      "job": "召喚士",
+      "effect": "実行可フラグ",
+      "reason": "召喚士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名4399はCanStatusOff=trueのPvP系とみられ除外、2701はPvE群。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/summoner/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ルインジャ実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2724,
+      "name": "クリムゾンサイクロン実行可",
+      "job": "召喚士",
+      "effect": "実行可フラグ",
+      "reason": "召喚士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2724のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/summoner/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"クリムゾンサイクロン実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2725,
+      "name": "スリップストリーム実行可",
+      "job": "召喚士",
+      "effect": "実行可フラグ",
+      "reason": "召喚士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2725のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/summoner/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"スリップストリーム実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3873,
+      "name": "シアリングスパーク実行可",
+      "job": "召喚士",
+      "effect": "実行可フラグ",
+      "reason": "召喚士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3873のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/summoner/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"シアリングスパーク実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2853,
+      "name": "マウンテンバスター実行可",
+      "job": "召喚士",
+      "effect": "実行可フラグ",
+      "reason": "召喚士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2853のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/summoner/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"マウンテンバスター実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 4403,
+      "name": "クリムゾンストライク実行可",
+      "job": "召喚士",
+      "effect": "実行可フラグ",
+      "reason": "召喚士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名4400はCanStatusOff=trueのPvP系とみられ除外、4403はCanStatusOff=falseでPvE実行可フラグの型と一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/summoner/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"クリムゾンストライク実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2704,
+      "name": "再生の炎",
+      "job": "召喚士",
+      "effect": "継続回復の発動待機",
+      "reason": "召喚士。継続回復の発動待機であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2704のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/summoner/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"再生の炎\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 2705,
+      "name": "再生の炎：効果",
+      "job": "召喚士",
+      "effect": "継続回復",
+      "reason": "召喚士。継続回復であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は2705のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/summoner/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"再生の炎：効果\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1868,
+      "name": "不死鳥の翼",
+      "job": "召喚士",
+      "effect": "継続回復",
+      "reason": "召喚士。継続回復であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名2030・3230はCanStatusOff=true・PartyListPriority=0のPvP系とみられ除外、1868はPartyListPriority=5。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/summoner/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"不死鳥の翼\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3874,
+      "name": "ルクス・ソラリス実行可",
+      "job": "召喚士",
+      "effect": "実行可フラグ",
+      "reason": "召喚士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3874のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/summoner/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ルクス・ソラリス実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1234,
+      "name": "ヴァルファイア実行可",
+      "job": "赤魔道士",
+      "effect": "実行可フラグ",
+      "reason": "赤魔道士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は1234のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/redmage/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ヴァルファイア実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1235,
+      "name": "ヴァルストーン実行可",
+      "job": "赤魔道士",
+      "effect": "実行可フラグ",
+      "reason": "赤魔道士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は1235のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/redmage/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ヴァルストーン実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1238,
+      "name": "アクセラレーション",
+      "job": "赤魔道士",
+      "effect": "キャスト無効化・特定魔法効果",
+      "reason": "赤魔道士。キャスト無効化・特定魔法効果であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は1238のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/redmage/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"アクセラレーション\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3877,
+      "name": "ノーブルインパクト実行可",
+      "job": "赤魔道士",
+      "effect": "実行可フラグ",
+      "reason": "赤魔道士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3877のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/redmage/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ノーブルインパクト実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3876,
+      "name": "ブライヤー・クロゼ実行可",
+      "job": "赤魔道士",
+      "effect": "実行可フラグ",
+      "reason": "赤魔道士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名4321はCanStatusOff=trueのPvP系とみられ除外、3876はPvE群。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/redmage/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ブライヤー・クロゼ実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3875,
+      "name": "魔法剣コンボ実行可",
+      "job": "赤魔道士",
+      "effect": "実行可フラグ",
+      "reason": "赤魔道士。実行可フラグ（マナ消費免除）であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3875のみ、MaxStacks=3が公式ガイドと一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/redmage/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"魔法剣コンボ実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3878,
+      "name": "プリフルジェンス実行可",
+      "job": "赤魔道士",
+      "effect": "実行可フラグ",
+      "reason": "赤魔道士。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名4322はCanStatusOff=trueのPvP系とみられ除外、3878はPvE群。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/redmage/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"プリフルジェンス実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1393,
+      "name": "連続魔",
+      "job": "赤魔道士",
+      "effect": "キャスト無効化",
+      "reason": "赤魔道士。キャスト無効化であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名1249は汎用説明、1378・1798・5438はIsPermanent=true・PartyListPriority=200の別系統のため除外、1393は説明文に赤魔道士のジョブアクション限定と明記。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/redmage/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"連続魔\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3675,
+      "name": "色魔法2実行可",
+      "job": "ピクトマンサー",
+      "effect": "実行可フラグ",
+      "reason": "ピクトマンサー。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名4100はPartyListPriority=0のPvP系とみられ除外、3675はPartyListPriority=33。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/pictomancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"色魔法2実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3676,
+      "name": "色魔法3実行可",
+      "job": "ピクトマンサー",
+      "effect": "実行可フラグ",
+      "reason": "ピクトマンサー。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名4101はPartyListPriority=0のPvP系とみられ除外、3676はPartyListPriority=33。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/pictomancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"色魔法3実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3674,
+      "name": "サブトラクティブパレット",
+      "job": "ピクトマンサー",
+      "effect": "色魔法変化状態",
+      "reason": "ピクトマンサー。色魔法変化状態（ゲージ系）であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名4102はMaxStacks=0・PartyListPriority=0のPvP系とみられ除外、3674はMaxStacks=3が公式ガイドと一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/pictomancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"サブトラクティブパレット\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3691,
+      "name": "色調反転",
+      "job": "ピクトマンサー",
+      "effect": "ペイント変化フラグ",
+      "reason": "ピクトマンサー。ペイント変化フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3691のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/pictomancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"色調反転\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3680,
+      "name": "ハンマーコンボ実行可",
+      "job": "ピクトマンサー",
+      "effect": "実行可フラグ",
+      "reason": "ピクトマンサー。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3680のみ、MaxStacks=3が公式ガイドと一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/pictomancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ハンマーコンボ実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3690,
+      "name": "サブトラクティブパレット実行可",
+      "job": "ピクトマンサー",
+      "effect": "実行可フラグ",
+      "reason": "ピクトマンサー。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3690のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/pictomancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"サブトラクティブパレット実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3688,
+      "name": "インスタレーション",
+      "job": "ピクトマンサー",
+      "effect": "キャスト・リキャスト短縮",
+      "reason": "ピクトマンサー。キャスト・リキャスト短縮（速度）であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3688のみ、MaxStacks=5が公式ガイドの5スタックと一致。既存ignoreの3689は［被］側で別ID。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/pictomancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"インスタレーション\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3679,
+      "name": "レインボードリップ効果アップ",
+      "job": "ピクトマンサー",
+      "effect": "特定魔法のリキャスト短縮・キャスト無効化",
+      "reason": "ピクトマンサー。特定魔法のリキャスト短縮・キャスト無効化であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は3679のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/pictomancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"レインボードリップ効果アップ\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 3681,
+      "name": "スタープリズム実行可",
+      "job": "ピクトマンサー",
+      "effect": "実行可フラグ",
+      "reason": "ピクトマンサー。実行可フラグであり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名4118はCanStatusOff=true・PartyListPriority=0のPvP系とみられ除外、3681はPartyListPriority=36。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/pictomancer/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"スタープリズム実行可\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 84,
+      "name": "ブラッドバス",
+      "job": "近接DPS",
+      "effect": "HP吸収",
+      "reason": "近接ロール。HP吸収であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名1982は説明文に与ダメージ上昇を含むPvP系とみられ除外、84はParamModifier=25で説明文がHP吸収のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/monk/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"ブラッドバス\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1250,
+      "name": "トゥルーノース",
+      "job": "近接DPS",
+      "effect": "方向指定無効",
+      "reason": "近接ロール。方向指定無効であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名行は1250のみ。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/monk/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"トゥルーノース\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 1199,
+      "name": "プロトン",
+      "job": "遠隔物理DPS",
+      "effect": "移動速度上昇",
+      "reason": "遠隔物理ロール。移動速度上昇であり、表示カテゴリ（軽減・攻撃バフ（与ダメージ%）・クリ/DH発動率・無敵・敵デバフ型軽減）外。判別根拠: 同名1985は説明文に戦闘開始で終了の記載がなくPvP系とみられ除外、1199は説明文が公式ガイドと一致。",
+      "source": "公式ジョブガイド Patch 7.5 Lv100 https://jp.finalfantasyxiv.com/jobguide/bard/ / XIVAPI v2 Statusシート日本語名完全一致検索 Name=\"プロトン\"（language=ja、fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier）で行ID・説明文等を確認"
+    },
+    {
+      "statusId": 48,
+      "name": "食事（Well Fed）",
+      "job": "共通",
+      "effect": "食事効果（ステータス上昇）",
+      "reason": "調理品（食事）使用で付く食事バフ。HQ/NQ・品目・グレードでステータスIDは分かれず、単一ID48に集約される（区別はParam側）。サブステータス上昇は軽減・与ダメージ%・クリ/DH発動率・無敵の表示カテゴリ外のため無視する。同定根拠: XIVAPI v2 Statusシート現行行48 Name=「食事」Description=「食事の効果を受けている状態。」ClassJobCategory=全クラス（英語名Well Fed）。idConfidence相当: high",
+      "source": "https://v2.xivapi.com/api/sheet/Status?language=ja&rows=48,49&fields=Name,Description,IsPermanent,PartyListPriority,MaxStacks,CanStatusOff,ParamModifier,ClassJobCategory.Name / https://deepwiki.com/PunishXIV/Artisan/5.4-consumables-management （Food=48 Well Fed、HQ/NQはParam matching）"
+    },
+    {
+      "statusId": 360,
+      "name": "カンパニーアクション：食事効果時間延長",
+      "job": "共通",
+      "effect": "食事効果時間延長（FCアクション）",
+      "reason": "FCアクション「食事効果時間延長」分。食事バフ本体48とは別ステータスで、戦闘数値（軽減・与ダメージ%・発動率・無敵）に無関係。同定根拠: XIVAPI v2 Statusシート現行行360 Name=「カンパニーアクション：食事効果時間延長」Description=「食事の効果時間を延長する状態。」IsPermanent=true・ClassJobCategory=全クラスで、既存FCアクション364/365と同型。idConfidence相当: high。なお同説明の1084「食事効果時間延長」は付与経路未確認のため未登録",
+      "source": "https://v2.xivapi.com/api/sheet/Status?language=ja&rows=360,1084&fields=Name,Description,IsPermanent,PartyListPriority,CanStatusOff,ParamModifier,ClassJobCategory.Name"
+    }
+  ]
+}
