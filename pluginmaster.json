@@ -1,0 +1,26 @@
+[
+  {
+    "Author": "miaw0110",
+    "Name": "Party Buff Display",
+    "Punchline": "Mitigation and attack buff percentages next to the party list.",
+    "Description": "Shows per-member mitigation %, damage-up %, crit/DH rate points and invulnerability, computed locally from visible statuses. No network access, no automation. Open settings with /pbd.",
+    "InternalName": "PartyBuffDisplay",
+    "AssemblyVersion": "1.0.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "RepoUrl": "https://github.com/miaw0110/PartyBuffDisplay",
+    "Tags": [
+      "party",
+      "buff",
+      "mitigation",
+      "ui"
+    ],
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/miaw0110/PartyBuffDisplay/releases/download/v1.0.0/PartyBuffDisplay.zip",
+    "DownloadLinkUpdate": "https://github.com/miaw0110/PartyBuffDisplay/releases/download/v1.0.0/PartyBuffDisplay.zip",
+    "LastUpdate": 1797433274,
+    "Changelog": "Initial release.",
+    "DownloadCount": 0
+  }
+]
