@@ -5,7 +5,7 @@
     "Punchline": "Mitigation and attack buff percentages next to the party list.",
     "Description": "Shows per-member mitigation % and damage-up % as chips next to the party list. The attack chip frame blinks while crit/DH buffs are active. Open settings with /pbd.",
     "InternalName": "PartyBuffDisplay",
-    "AssemblyVersion": "1.0.0.0",
+    "AssemblyVersion": "1.0.1.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/miaw0110/PartyBuffDisplay",
@@ -17,10 +17,10 @@
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/miaw0110/PartyBuffDisplay/releases/download/v1.0.0/PartyBuffDisplay.zip",
-    "DownloadLinkUpdate": "https://github.com/miaw0110/PartyBuffDisplay/releases/download/v1.0.0/PartyBuffDisplay.zip",
-    "LastUpdate": 1797433274,
-    "Changelog": "Initial release.",
+    "DownloadLinkInstall": "https://github.com/miaw0110/PartyBuffDisplay/releases/download/v1.0.1/PartyBuffDisplay.zip",
+    "DownloadLinkUpdate": "https://github.com/miaw0110/PartyBuffDisplay/releases/download/v1.0.1/PartyBuffDisplay.zip",
+    "LastUpdate": 1797526082,
+    "Changelog": "Fixed the plugin icon not showing in the installer.",
     "DownloadCount": 0,
     "IconUrl": "https://raw.githubusercontent.com/miaw0110/PartyBuffDisplay/main/images/icon.png"
   }
