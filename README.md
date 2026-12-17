@@ -8,7 +8,7 @@
 2. **Custom Plugin Repositories** の空欄に次のURLを貼り、**+** を押す
 
    ```
-   https://raw.githubusercontent.com/miaw0110/PartyBuffDisplay/main/pluginmaster.json
+   https://raw.githubusercontent.com/miaw0110/DalamudPlugins/main/pluginmaster.json
    ```
 
 3. リポジトリが有効になっていることを確認して **Save and Close**
