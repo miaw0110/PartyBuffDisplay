@@ -1,11 +1,11 @@
 <Project Sdk="Dalamud.NET.Sdk/15.0.0">
   <PropertyGroup>
-    <Version>1.0.1.0</Version>
+    <Version>1.0.2.0</Version>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <Author>miaw0110</Author>
     <Name>Party Buff Display</Name>
     <Punchline>Mitigation and attack buff percentages next to the party list.</Punchline>
-    <Description>Shows per-member mitigation % and damage-up % as chips next to the party list. The attack chip frame blinks while crit/DH buffs are active.</Description>
+    <Description>Shows per-member mitigation % and damage-up % as chips next to the party list. The attack chip frame blinks while crit/DH buffs are active. PTリストの横に軽減率と与ダメージ上昇率を表示します。</Description>
     <Tags>party;buff;mitigation</Tags>
     <RepoUrl>https://github.com/miaw0110/PartyBuffDisplay</RepoUrl>
     <IconUrl>https://raw.githubusercontent.com/miaw0110/PartyBuffDisplay/main/images/icon.png</IconUrl>
