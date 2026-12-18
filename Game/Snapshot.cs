@@ -127,6 +127,31 @@ public static class SnapshotBuilder
         return true;
     }
 
+    // Find the component node for a component pointer without
+    // dereferencing the component itself: freshly added enemy
+    // rows can hold stale/freed component pointers, and reading
+    // OwnerNode through one is an AccessViolation (2026-12-19
+    // crash with ~9 enemies at once). Only nodes from the
+    // addon's own node list are dereferenced.
+    private static unsafe AtkResNode* NodeForComponent(
+        AtkUnitBase* addon, void* component)
+    {
+        if (!SanePtr(addon) || !SanePtr(component)) return null;
+        var uld = &addon->UldManager;
+        if (!SanePtr(uld->NodeList)) return null;
+        int nodeCount = uld->NodeListCount;
+        if (nodeCount <= 0 || nodeCount > 1024) return null;
+        for (int i = 0; i < nodeCount; i++)
+        {
+            var node = uld->NodeList[i];
+            if (!SanePtr(node)) continue;
+            var compNode = node->GetAsAtkComponentNode();
+            if (compNode != null && compNode->Component == component)
+                return node;
+        }
+        return null;
+    }
+
     public static unsafe Snapshot Build(Plugin plugin)
     {
         var cfg = plugin.Config;
@@ -183,8 +208,10 @@ public static class SnapshotBuilder
                 && SanePtr(enemyAddon->EnemyOneComponent))
             {
                 var btn = enemyAddon->EnemyOneComponent[i];
-                if (SanePtr(btn) && SanePtr(btn->OwnerNode))
-                    es.HasRow = NodeGeometry((AtkResNode*)btn->OwnerNode,
+                var btnNode = NodeForComponent(
+                    (AtkUnitBase*)enemyAddon, btn);
+                if (btnNode != null)
+                    es.HasRow = NodeGeometry(btnNode,
                         (AtkUnitBase*)enemyAddon, out es.RowPos, out es.RowSize, out var dump);
                 cal.Add($"enemy[{i}] entity={es.EntityId} name={es.Name} hasRow={es.HasRow} " +
                         $"pos=({es.RowPos.X:F1},{es.RowPos.Y:F1}) size=({es.RowSize.X:F1},{es.RowSize.Y:F1})");
@@ -348,8 +375,10 @@ public static class SnapshotBuilder
             bool has = false;
             Vector2 pos = default, size = default;
             string dump = "no component";
-            if (SanePtr(comp) && SanePtr(comp->OwnerNode))
-                has = NodeGeometry((AtkResNode*)comp->OwnerNode,
+            var compNode = NodeForComponent(
+                (AtkUnitBase*)partyAddon, comp);
+            if (compNode != null)
+                has = NodeGeometry(compNode,
                     (AtkUnitBase*)partyAddon, out pos, out size, out dump);
             cal.Add($"party[{i}] entity={entityId} displayRow={displayRow} addonDisplayRow={row.DisplayRow} " +
                     $"matched={matched} name={ms?.Name} hasRow={has} pos=({pos.X:F1},{pos.Y:F1}) " +
